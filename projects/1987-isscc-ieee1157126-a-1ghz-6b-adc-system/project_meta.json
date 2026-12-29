@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "1987-isscc-ieee1157126-a-1ghz-6b-adc-system",
+  "tag": "ti_1987_1157126",
+  "skill_version": "1.9.2",
+  "n_bits": 6,
+  "fs_hz": 1000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_1987_1157126_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 36.62,
+  "calibrated": false
+}
