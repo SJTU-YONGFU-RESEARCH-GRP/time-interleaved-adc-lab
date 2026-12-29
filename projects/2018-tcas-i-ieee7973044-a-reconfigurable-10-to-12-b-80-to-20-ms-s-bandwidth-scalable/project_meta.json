@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2018-tcas-i-ieee7973044-a-reconfigurable-10-to-12-b-80-to-20-ms-s-bandwidth-scalable",
+  "tag": "ti_2018_7973044",
+  "skill_version": "1.9.2",
+  "n_bits": 12,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2018_7973044_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.84,
+  "calibrated": false
+}

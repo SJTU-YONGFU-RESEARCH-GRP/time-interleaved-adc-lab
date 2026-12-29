@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2026-tcas-i-ieee11626166-a-112-gs-s-7-b-64-time-interleaved-hybrid-adc-achieving-43-1",
+  "tag": "ti_2026_11626166",
+  "skill_version": "1.9.2",
+  "n_bits": 7,
+  "fs_hz": 112000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2026_11626166_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 40.96,
+  "calibrated": false
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2021-jssc-ieee9409067-a-fully-dynamic-low-power-wideband-time-interleaved-noise-sh",
+  "tag": "ti_2021_9409067",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2021_9409067_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.95,
+  "calibrated": false
+}

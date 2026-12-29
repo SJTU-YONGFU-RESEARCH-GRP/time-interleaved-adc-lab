@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2024-isscc-ieee10454299-22-4-a-4-8gs-s-7-enob-time-interleaved-sar-adc-with-dither-b",
+  "tag": "ti_2024_10454299",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 4800000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2024_10454299_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.77,
+  "calibrated": true
+}

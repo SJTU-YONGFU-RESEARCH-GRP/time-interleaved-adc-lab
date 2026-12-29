@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2016-vlsi-ieee7573466-a-13-3-mw-60-mhz-bandwidth-76-db-dr-6-gs-s-ct-m-with-time-in",
+  "tag": "ti_2016_7573466",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 60000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2016_7573466_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.89,
+  "calibrated": false
+}

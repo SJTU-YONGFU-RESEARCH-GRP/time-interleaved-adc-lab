@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2021-jssc-ieee9420152-a-28-nm-10-b-2-2-gs-s-18-2-mw-relative-prime-time-interleave",
+  "tag": "ti_2021_9420152",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2021_9420152_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.85,
+  "calibrated": true
+}

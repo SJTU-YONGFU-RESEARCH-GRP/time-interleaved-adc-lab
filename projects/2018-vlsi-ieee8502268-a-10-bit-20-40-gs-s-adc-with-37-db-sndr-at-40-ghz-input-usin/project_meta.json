@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2018-vlsi-ieee8502268-a-10-bit-20-40-gs-s-adc-with-37-db-sndr-at-40-ghz-input-usin",
+  "tag": "ti_2018_8502268",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 40000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2018_8502268_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.8,
+  "calibrated": true
+}

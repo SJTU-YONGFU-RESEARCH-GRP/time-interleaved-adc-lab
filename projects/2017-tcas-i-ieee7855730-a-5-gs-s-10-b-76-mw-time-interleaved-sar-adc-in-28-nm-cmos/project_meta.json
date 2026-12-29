@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2017-tcas-i-ieee7855730-a-5-gs-s-10-b-76-mw-time-interleaved-sar-adc-in-28-nm-cmos",
+  "tag": "ti_2017_7855730",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2017_7855730_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 45.06,
+  "calibrated": false
+}

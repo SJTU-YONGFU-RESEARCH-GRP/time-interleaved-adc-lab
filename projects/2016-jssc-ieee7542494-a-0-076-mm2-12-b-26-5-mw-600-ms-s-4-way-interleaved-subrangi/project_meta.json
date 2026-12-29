@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2016-jssc-ieee7542494-a-0-076-mm2-12-b-26-5-mw-600-ms-s-4-way-interleaved-subrangi",
+  "tag": "ti_2016_7542494",
+  "skill_version": "1.9.2",
+  "n_bits": 12,
+  "fs_hz": 600000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2016_7542494_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.8,
+  "calibrated": false
+}

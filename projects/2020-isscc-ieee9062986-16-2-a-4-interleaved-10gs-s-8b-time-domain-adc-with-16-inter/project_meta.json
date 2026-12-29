@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2020-isscc-ieee9062986-16-2-a-4-interleaved-10gs-s-8b-time-domain-adc-with-16-inter",
+  "tag": "ti_2020_9062986",
+  "skill_version": "1.9.2",
+  "n_bits": 8,
+  "fs_hz": 10000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2020_9062986_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.37,
+  "calibrated": false
+}

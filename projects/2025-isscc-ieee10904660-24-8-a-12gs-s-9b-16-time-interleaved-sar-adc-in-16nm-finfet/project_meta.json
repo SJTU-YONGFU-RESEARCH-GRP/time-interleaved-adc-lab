@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2025-isscc-ieee10904660-24-8-a-12gs-s-9b-16-time-interleaved-sar-adc-in-16nm-finfet",
+  "tag": "ti_2025_10904660",
+  "skill_version": "1.9.2",
+  "n_bits": 9,
+  "fs_hz": 12000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2025_10904660_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.61,
+  "calibrated": false
+}

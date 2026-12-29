@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2019-isscc-ieee8662313-20-3-a-50mhz-bandwidth-70-4db-sndr-calibration-free-time-int",
+  "tag": "ti_2019_8662313",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 50000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2019_8662313_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.78,
+  "calibrated": true
+}

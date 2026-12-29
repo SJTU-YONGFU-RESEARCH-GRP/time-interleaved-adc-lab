@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2017-isscc-ieee7870372-16-5-an-8gs-s-time-interleaved-sar-adc-with-unresolved-decis",
+  "tag": "ti_2017_7870372",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 8000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2017_7870372_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.89,
+  "calibrated": false
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2007-vlsi-ieee4342768-a-7b-1-1gs-s-reconfigurable-time-interleaved-adc-in-90nm-cmos",
+  "tag": "ti_2007_4342768",
+  "skill_version": "1.9.2",
+  "n_bits": 7,
+  "fs_hz": 1100000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2007_4342768_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 41.08,
+  "calibrated": false
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2021-vlsi-ieee9492436-a-20gs-s-8b-time-interleaved-time-domain-adc-with-input-inde",
+  "tag": "ti_2021_9492436",
+  "skill_version": "1.9.2",
+  "n_bits": 8,
+  "fs_hz": 20000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2021_9492436_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.14,
+  "calibrated": true
+}

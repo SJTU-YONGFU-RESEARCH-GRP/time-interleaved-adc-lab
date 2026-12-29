@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2020-tcas-i-ieee8634872-first-order-statistic-based-fast-blind-calibration-of-time-s",
+  "tag": "ti_2020_8634872",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2020_8634872_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.83,
+  "calibrated": true
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2020-jssc-ieee9165099-an-8-bit-10-gs-s-16-interpolation-based-time-domain-adc-with",
+  "tag": "ti_2020_9165099",
+  "skill_version": "1.9.2",
+  "n_bits": 8,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2020_9165099_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.87,
+  "calibrated": true
+}

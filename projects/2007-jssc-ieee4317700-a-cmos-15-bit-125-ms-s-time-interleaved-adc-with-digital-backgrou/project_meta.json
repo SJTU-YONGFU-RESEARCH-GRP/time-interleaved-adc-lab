@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2007-jssc-ieee4317700-a-cmos-15-bit-125-ms-s-time-interleaved-adc-with-digital-backgrou",
+  "tag": "ti_2007_4317700",
+  "skill_version": "1.9.2",
+  "n_bits": 15,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2007_4317700_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.8,
+  "calibrated": true
+}

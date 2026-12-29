@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2025-jssc-ieee10587286-a-1-gs-s-11-b-time-interleaved-sar-adc-with-robust-fast-and",
+  "tag": "ti_2025_10587286",
+  "skill_version": "1.9.2",
+  "n_bits": 11,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2025_10587286_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.88,
+  "calibrated": true
+}

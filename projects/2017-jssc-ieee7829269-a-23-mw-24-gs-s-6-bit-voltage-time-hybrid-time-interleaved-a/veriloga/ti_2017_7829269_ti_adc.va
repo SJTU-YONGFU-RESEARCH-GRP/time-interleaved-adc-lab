@@ -1,0 +1,7 @@
+// Verilog-A 2-way TI-ADC model for ti_2017_7829269
+`include "disciplines.vams"
+module ti_2017_7829269_va(vin, vout);
+  input vin; output vout; electrical vin, vout;
+  parameter real vdd = 1.8; parameter integer levels = 64;
+  analog begin V(vout) <+ floor(max(0.0, min(vdd, V(vin))) / vdd * (levels - 1) + 0.5) * vdd / (levels - 1); end
+endmodule

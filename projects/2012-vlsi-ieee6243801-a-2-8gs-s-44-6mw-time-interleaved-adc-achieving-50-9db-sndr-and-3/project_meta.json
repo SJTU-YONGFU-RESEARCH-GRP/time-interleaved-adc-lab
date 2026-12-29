@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2012-vlsi-ieee6243801-a-2-8gs-s-44-6mw-time-interleaved-adc-achieving-50-9db-sndr-and-3",
+  "tag": "ti_2012_6243801",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2800000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2012_6243801_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.76,
+  "calibrated": false
+}

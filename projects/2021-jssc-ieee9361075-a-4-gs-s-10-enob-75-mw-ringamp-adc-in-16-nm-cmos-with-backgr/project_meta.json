@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2021-jssc-ieee9361075-a-4-gs-s-10-enob-75-mw-ringamp-adc-in-16-nm-cmos-with-backgr",
+  "tag": "ti_2021_9361075",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2021_9361075_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.7,
+  "calibrated": false
+}

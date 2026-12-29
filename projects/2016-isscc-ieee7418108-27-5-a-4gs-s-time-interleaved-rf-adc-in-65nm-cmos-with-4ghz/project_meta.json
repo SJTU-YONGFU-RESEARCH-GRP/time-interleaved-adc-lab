@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2016-isscc-ieee7418108-27-5-a-4gs-s-time-interleaved-rf-adc-in-65nm-cmos-with-4ghz",
+  "tag": "ti_2016_7418108",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 4000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2016_7418108_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.73,
+  "calibrated": false
+}

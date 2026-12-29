@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2017-jssc-ieee7983356-a-10-b-800-ms-s-time-interleaved-sar-adc-with-fast-variance",
+  "tag": "ti_2017_7983356",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2017_7983356_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.62,
+  "calibrated": false
+}

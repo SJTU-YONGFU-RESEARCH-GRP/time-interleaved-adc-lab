@@ -1,0 +1,23 @@
+* Full-Tx Sky130 2-Way Time-Interleaved ADC Front-End Top (RSI v1.9.2) - ti_2018_8356765
+.subckt ti_2018_8356765_comp clk vip vin outp outn avdd avss
+Mtail nt1 clk avss avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.15u nf=2 ad=0.81p as=1.62p pd=6.54u ps=13.08u
+M1 d1 vip nt1 avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2 ad=0.54p as=1.08p pd=4.54u ps=9.08u
+M2 d2 vin nt1 avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2 ad=0.54p as=1.08p pd=4.54u ps=9.08u
+Mp1 d1 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.0u l=0.15u nf=2 ad=0.27p as=0.54p pd=2.54u ps=5.08u
+Mp2 d2 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.0u l=0.15u nf=2 ad=0.27p as=0.54p pd=2.54u ps=5.08u
+Ml1 outp outn d1 avdd sky130_fd_pr__pfet_01v8 w=4.0u l=0.15u nf=2 ad=0.54p as=1.08p pd=4.54u ps=9.08u
+Ml2 outn outp d2 avdd sky130_fd_pr__pfet_01v8 w=4.0u l=0.15u nf=2 ad=0.54p as=1.08p pd=4.54u ps=9.08u
+Mn1 outp outn avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2 ad=0.54p as=1.08p pd=4.54u ps=9.08u
+Mn2 outn outp avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2 ad=0.54p as=1.08p pd=4.54u ps=9.08u
+.ends ti_2018_8356765_comp
+
+.subckt ti_2018_8356765_top vin clk0 clk1 q0p q0n q1p q1n avdd avss dvdd dvss
+Xrin vin vin_f avss sky130_fd_pr__res_high_po_5p73 l=8.25 m=2
+Msw0 vin_f clk0 vh0 avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.15u nf=2 ad=0.81p as=1.62p pd=6.54u ps=13.08u
+Ch0 vh0 avss 100f
+Msw1 vin_f clk1 vh1 avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.15u nf=2 ad=0.81p as=1.62p pd=6.54u ps=13.08u
+Ch1 vh1 avss 100f
+Vvcm vcm avss DC 0.45
+Xcmp0 clk1 vh0 vcm q0p q0n dvdd dvss ti_2018_8356765_comp
+Xcmp1 clk0 vh1 vcm q1p q1n dvdd dvss ti_2018_8356765_comp
+.ends ti_2018_8356765_top

@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2016-isscc-ieee7418110-27-7-a-10b-2-6gs-s-time-interleaved-sar-adc-with-background",
+  "tag": "ti_2016_7418110",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2600000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2016_7418110_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.81,
+  "calibrated": true
+}

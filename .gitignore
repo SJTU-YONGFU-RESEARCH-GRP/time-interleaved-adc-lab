@@ -1,0 +1,7 @@
+*.raw/
+*.psf/
+*.ahdlSimDB/
+*.log
+*.ic
+__pycache__/
+.venv/

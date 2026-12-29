@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2015-vlsi-ieee7231248-a-25gs-s-6b-ti-binary-search-adc-with-soft-decision-selectio",
+  "tag": "ti_2015_7231248",
+  "skill_version": "1.9.2",
+  "n_bits": 6,
+  "fs_hz": 25000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2015_7231248_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 36.01,
+  "calibrated": false
+}

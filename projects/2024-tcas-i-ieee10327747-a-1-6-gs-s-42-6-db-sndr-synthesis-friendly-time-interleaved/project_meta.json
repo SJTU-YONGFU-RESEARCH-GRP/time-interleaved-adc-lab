@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2024-tcas-i-ieee10327747-a-1-6-gs-s-42-6-db-sndr-synthesis-friendly-time-interleaved",
+  "tag": "ti_2024_10327747",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 1600000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2024_10327747_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.85,
+  "calibrated": false
+}

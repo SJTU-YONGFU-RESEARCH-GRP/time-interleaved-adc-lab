@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2022-vlsi-ieee9830329-a-6-0mw-3-8gs-s-7b-vtc-tdc-assisted-interleaved-sar-adc-with",
+  "tag": "ti_2022_9830329",
+  "skill_version": "1.9.2",
+  "n_bits": 7,
+  "fs_hz": 3800000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2022_9830329_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 40.78,
+  "calibrated": false
+}

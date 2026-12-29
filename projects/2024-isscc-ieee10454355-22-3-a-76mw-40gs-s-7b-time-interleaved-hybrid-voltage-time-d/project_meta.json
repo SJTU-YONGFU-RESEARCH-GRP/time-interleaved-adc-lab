@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2024-isscc-ieee10454355-22-3-a-76mw-40gs-s-7b-time-interleaved-hybrid-voltage-time-d",
+  "tag": "ti_2024_10454355",
+  "skill_version": "1.9.2",
+  "n_bits": 7,
+  "fs_hz": 40000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2024_10454355_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 40.81,
+  "calibrated": false
+}

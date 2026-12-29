@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2017-jssc-ieee7909045-a-25-gs-s-6b-ti-two-stage-multi-bit-search-adc-with-soft-dec",
+  "tag": "ti_2017_7909045",
+  "skill_version": "1.9.2",
+  "n_bits": 6,
+  "fs_hz": 25000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2017_7909045_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 36.04,
+  "calibrated": false
+}

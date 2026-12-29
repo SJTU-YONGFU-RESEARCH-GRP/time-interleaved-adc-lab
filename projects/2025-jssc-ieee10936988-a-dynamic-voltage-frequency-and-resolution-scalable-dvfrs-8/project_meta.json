@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2025-jssc-ieee10936988-a-dynamic-voltage-frequency-and-resolution-scalable-dvfrs-8",
+  "tag": "ti_2025_10936988",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 734000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2025_10936988_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.9,
+  "calibrated": false
+}

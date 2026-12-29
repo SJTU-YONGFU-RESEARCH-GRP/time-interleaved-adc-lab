@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2000-tcas-ii-ieee850419-a-digital-background-calibration-technique-f",
+  "tag": "ti_2000_850419",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2000_850419_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.87,
+  "calibrated": true
+}

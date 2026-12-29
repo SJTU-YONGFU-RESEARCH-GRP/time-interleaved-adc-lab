@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2024-isscc-ieee10454361-22-5-a-42gs-s-7b-16nm-massively-time-interleaved-slope-adc",
+  "tag": "ti_2024_10454361",
+  "skill_version": "1.9.2",
+  "n_bits": 7,
+  "fs_hz": 42000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2024_10454361_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 40.96,
+  "calibrated": false
+}

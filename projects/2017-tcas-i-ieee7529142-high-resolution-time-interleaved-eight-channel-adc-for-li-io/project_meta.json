@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2017-tcas-i-ieee7529142-high-resolution-time-interleaved-eight-channel-adc-for-li-io",
+  "tag": "ti_2017_7529142",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2017_7529142_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 44.87,
+  "calibrated": false
+}

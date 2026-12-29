@@ -1,0 +1,17 @@
+{
+  "repo": "time-interleaved-adc",
+  "slug": "2022-tcas-i-ieee9815187-a-2-5-gs-s-7-bit-5-way-time-interleaved-sar-adc-with-on-chip",
+  "tag": "ti_2022_9815187",
+  "skill_version": "1.9.2",
+  "n_bits": 7,
+  "fs_hz": 2500000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2022_9815187_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 40.99,
+  "calibrated": true
+}
