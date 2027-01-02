@@ -1,0 +1,25 @@
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010, Fig. 16) Double-Sampled MDAC Sharing One OTA (Ch1 & Ch3)
+.subckt law2010_ds_mdac vin vdac1 vdac3 phi1 phi2 vcm vout avdd avss
+* Channel 1 capacitor pair (Cs1, Cf1) — samples on phi1, amplifies on phi2
+Xsw_s1a vin   phi1 ns1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_s1b vdac1 phi2 ns1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cs1 ns1_b nsum1 200f
+Xsw_f1a vin   phi1 nf1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_f1b vout  phi2 nf1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cf1 nf1_b nsum1 200f
+Xsw_z1 nsum1 phi1 vcm avss sky130_fd_pr__nfet_01v8 w=3.0u l=0.15u nf=1
+Xsw_c1 nsum1 phi2 nsum_ota avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+* Channel 3 capacitor pair (Cs3, Cf3) — samples on phi2, amplifies on phi1
+Xsw_s3a vin   phi2 ns3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_s3b vdac3 phi1 ns3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cs3 ns3_b nsum3 200f
+Xsw_f3a vin   phi2 nf3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_f3b vout  phi1 nf3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cf3 nf3_b nsum3 200f
+Xsw_z3 nsum3 phi2 vcm avss sky130_fd_pr__nfet_01v8 w=3.0u l=0.15u nf=1
+Xsw_c3 nsum3 phi1 nsum_ota avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+* Shared OTA summing-node parasitic Cpar (creates cross-channel memory coupling m13/m31!)
+Cpar_sum nsum_ota avss 40f
+Xota vcm nsum_ota vout avdd avss law2010_fc_ota
+Cload vout avss 150f
+.ends law2010_ds_mdac

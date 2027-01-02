@@ -1,0 +1,3 @@
+mode,sndr_db,sfdr_db,noise_floor_db,delta_floor_db
+noiseless_conservative,51.07,53.64,-82.93,0.00
+tran_noise_conservative,38.05,44.76,-51.67,+31.25

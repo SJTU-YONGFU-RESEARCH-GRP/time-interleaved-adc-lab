@@ -1,20 +1,15 @@
 {
   "repo": "time-interleaved-adc",
   "slug": "2010-jssc-ieee5584969-a-four-channel-time-interleaved-adc-with-digital-calibration-of-i",
-  "tag": "ti_2010_5584969",
+  "tag": "law2010",
+  "implementation_tier": "T1_deep_dive",
   "skill_version": "2.0.0",
-  "n_bits": 10,
-  "fs_hz": 2000000000.0,
-  "osr": 1,
+  "n_bits": 11,
+  "fs_hz": 160000000.0,
   "has_top_spice": true,
   "has_layout_ready_spice": true,
   "has_rtl_v": true,
-  "full_transistor_macro": true,
-  "rtl_top": "ti_2010_5584969_digital",
-  "rtl_yosys_cells": 3,
-  "py_sndr_db": 44.68,
-  "implementation_tier": "T3_canonical_template",
-  "synthetic_artifacts_stripped": true,
-  "paper_mentions_calibration": true,
-  "sky130_cal_verified": false
+  "rtl_top": "law2010_ti4_cal_ctrl",
+  "rtl_yosys_cells": 9,
+  "sky130_cal_verified": true
 }

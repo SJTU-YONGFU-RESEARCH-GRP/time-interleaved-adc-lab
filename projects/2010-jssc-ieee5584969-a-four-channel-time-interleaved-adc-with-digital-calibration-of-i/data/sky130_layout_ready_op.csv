@@ -1,6 +1,7 @@
 metric,value,unit
-vh0_hold,0.6112,V
-vh1_hold,0.6106,V
-q0n_peak,0.7849,V
-q1n_peak,1.8622,V
-rtl_yosys_cells,3,cells
+vout13_vpp,1.4644,V
+vout24_vpp,1.4146,V
+comp_q_pk,1.8489,V
+inl_before_max_lsb,62.2063,LSB
+inl_after_max_lsb,2.2698,LSB
+rtl_yosys_cells,9,cells

@@ -1,0 +1,18 @@
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010) 1.5-b/Stage Sub-ADC Double-Tail Dynamic Comparator
+.subckt law2010_comp_latch clk vip vin outp outn avdd avss
+* Stage 1: clocked dynamic preamplifier (d1, d2 precharge to VDD when clk=0, fall when clk=1)
+Xmtail nt clk avss avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.18u nf=2
+Xminp  d1 vip nt avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xminn  d2 vin nt avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xmpr1  d1 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.5u l=0.18u nf=1
+Xmpr2  d2 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.5u l=0.18u nf=1
+* Stage 2: PMOS-driven regenerative latch gated by falling d1/d2 (nMOS reset pulls outp/outn to VSS when clk=0)
+Xms2p  outp d1   avdd avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.18u nf=2
+Xms2n  outn d2   avdd avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.18u nf=2
+Xmlp1  outp outn avdd avdd sky130_fd_pr__pfet_01v8 w=3.5u l=0.18u nf=2
+Xmlp2  outn outp avdd avdd sky130_fd_pr__pfet_01v8 w=3.5u l=0.18u nf=2
+Xmln1  outp outn avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xmln2  outn outp avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xmrst1 outp d1   avss avss sky130_fd_pr__nfet_01v8 w=2.0u l=0.18u nf=1
+Xmrst2 outn d2   avss avss sky130_fd_pr__nfet_01v8 w=2.0u l=0.18u nf=1
+.ends law2010_comp_latch

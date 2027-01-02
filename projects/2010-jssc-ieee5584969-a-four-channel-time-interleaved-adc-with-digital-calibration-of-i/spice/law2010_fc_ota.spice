@@ -1,0 +1,23 @@
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010, Fig. 16) Shared Folded-Cascode OTA (Sky130 01v8)
+.subckt law2010_fc_ota vip vin vout avdd avss
+Iref avdd nb1 DC 80u
+Xmb1 nb1 nb1 avss avss sky130_fd_pr__nfet_01v8 w=8.0u l=0.50u nf=2
+Xmb_p nbp nbp avdd avdd sky130_fd_pr__pfet_01v8 w=16.0u l=0.50u nf=4
+Xmb_pn nbp nb1 avss avss sky130_fd_pr__nfet_01v8 w=8.0u l=0.50u nf=2
+Vbc_p nbcp avss DC 0.65
+Vbc_n nbcn avss DC 1.05
+* Input NMOS diff pair + tail
+Xmtail nt nb1 avss avss sky130_fd_pr__nfet_01v8 w=16.0u l=0.50u nf=4
+Xm1 fp vip nt avss sky130_fd_pr__nfet_01v8 w=20.0u l=0.30u nf=4
+Xm2 fn vin nt avss sky130_fd_pr__nfet_01v8 w=20.0u l=0.30u nf=4
+* Folded PMOS loads + cascodes
+Xmp_t1 fp nbp avdd avdd sky130_fd_pr__pfet_01v8 w=28.0u l=0.50u nf=4
+Xmp_t2 fn nbp avdd avdd sky130_fd_pr__pfet_01v8 w=28.0u l=0.50u nf=4
+Xmp_c1 nm_ref nbcp fp avdd sky130_fd_pr__pfet_01v8 w=16.0u l=0.30u nf=4
+Xmp_c2 vout   nbcp fn avdd sky130_fd_pr__pfet_01v8 w=16.0u l=0.30u nf=4
+* Bottom NMOS cascoded mirror
+Xmn_c1 nm_ref nbcn bn1 avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.30u nf=2
+Xmn_c2 vout   nbcn bn2 avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.30u nf=2
+Xmn_b1 bn1 nm_ref avss avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.50u nf=4
+Xmn_b2 bn2 nm_ref avss avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.50u nf=4
+.ends law2010_fc_ota

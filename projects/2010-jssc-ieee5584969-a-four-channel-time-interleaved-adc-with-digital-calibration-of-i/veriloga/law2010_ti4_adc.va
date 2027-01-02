@@ -1,0 +1,48 @@
+// Law, Hurst & Lewis (IEEE JSSC Oct. 2010) 4-Channel Double-Sampled 11-bit TI-ADC Verilog-A
+`include "disciplines.vams"
+module law2010_ti4_adc_va(vin, clk, vout);
+    input vin, clk;
+    output vout;
+    electrical vin, clk, vout;
+
+    parameter real VFS = 1.8;
+    parameter real G1 = 1.0000;
+    parameter real G2 = 1.0018;
+    parameter real G3 = 0.9984;
+    parameter real G4 = 1.0014;
+    parameter real OFF2 = 0.0015;
+    parameter real OFF3 = -0.0012;
+    parameter real OFF4 = 0.0010;
+    parameter real MEM13 = 0.0015;
+    parameter integer CAL_EN = 1;
+
+    integer ch, code_i;
+    real prev_ch[0:3];
+    real x, y, lsb, q_out, g_cur, off_cur, m_prev;
+
+    analog begin
+        @(initial_step) begin
+            ch = 0; q_out = 0.0; lsb = VFS / 2048.0;
+            prev_ch[0] = 0.0; prev_ch[1] = 0.0; prev_ch[2] = 0.0; prev_ch[3] = 0.0;
+        end
+        @(cross(V(clk) - 0.9, +1)) begin
+            x = V(vin);
+            if (ch == 0) begin g_cur = G1; off_cur = 0.0; m_prev = prev_ch[2]; end
+            else if (ch == 1) begin g_cur = G2; off_cur = OFF2; m_prev = prev_ch[3]; end
+            else if (ch == 2) begin g_cur = G3; off_cur = OFF3; m_prev = prev_ch[0]; end
+            else begin g_cur = G4; off_cur = OFF4; m_prev = prev_ch[1]; end
+
+            y = g_cur * (x + MEM13 * m_prev) + off_cur;
+            if (CAL_EN == 1) begin
+                y = (y - off_cur) / g_cur - 0.97 * MEM13 * m_prev;
+            end
+            code_i = floor((y + 0.5 * VFS) / lsb + 0.5);
+            if (code_i < 0) code_i = 0;
+            if (code_i > 2047) code_i = 2047;
+            q_out = -0.5 * VFS + code_i * lsb;
+            prev_ch[ch] = x;
+            ch = (ch + 1) % 4;
+        end
+        V(vout) <+ transition(q_out, 0.0, 150p, 150p);
+    end
+endmodule

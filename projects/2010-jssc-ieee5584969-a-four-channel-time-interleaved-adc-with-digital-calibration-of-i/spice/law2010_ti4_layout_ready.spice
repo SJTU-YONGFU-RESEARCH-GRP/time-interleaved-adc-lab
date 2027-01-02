@@ -1,0 +1,77 @@
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010) 4-Channel Double-Sampled TI-ADC Top
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010, Fig. 16) Shared Folded-Cascode OTA (Sky130 01v8)
+.subckt law2010_fc_ota vip vin vout avdd avss
+Iref avdd nb1 DC 80u
+Xmb1 nb1 nb1 avss avss sky130_fd_pr__nfet_01v8 w=8.0u l=0.50u nf=2
+Xmb_p nbp nbp avdd avdd sky130_fd_pr__pfet_01v8 w=16.0u l=0.50u nf=4
+Xmb_pn nbp nb1 avss avss sky130_fd_pr__nfet_01v8 w=8.0u l=0.50u nf=2
+Vbc_p nbcp avss DC 0.65
+Vbc_n nbcn avss DC 1.05
+* Input NMOS diff pair + tail
+Xmtail nt nb1 avss avss sky130_fd_pr__nfet_01v8 w=16.0u l=0.50u nf=4
+Xm1 fp vip nt avss sky130_fd_pr__nfet_01v8 w=20.0u l=0.30u nf=4
+Xm2 fn vin nt avss sky130_fd_pr__nfet_01v8 w=20.0u l=0.30u nf=4
+* Folded PMOS loads + cascodes
+Xmp_t1 fp nbp avdd avdd sky130_fd_pr__pfet_01v8 w=28.0u l=0.50u nf=4
+Xmp_t2 fn nbp avdd avdd sky130_fd_pr__pfet_01v8 w=28.0u l=0.50u nf=4
+Xmp_c1 nm_ref nbcp fp avdd sky130_fd_pr__pfet_01v8 w=16.0u l=0.30u nf=4
+Xmp_c2 vout   nbcp fn avdd sky130_fd_pr__pfet_01v8 w=16.0u l=0.30u nf=4
+* Bottom NMOS cascoded mirror
+Xmn_c1 nm_ref nbcn bn1 avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.30u nf=2
+Xmn_c2 vout   nbcn bn2 avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.30u nf=2
+Xmn_b1 bn1 nm_ref avss avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.50u nf=4
+Xmn_b2 bn2 nm_ref avss avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.50u nf=4
+.ends law2010_fc_ota
+
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010, Fig. 16) Double-Sampled MDAC Sharing One OTA (Ch1 & Ch3)
+.subckt law2010_ds_mdac vin vdac1 vdac3 phi1 phi2 vcm vout avdd avss
+* Channel 1 capacitor pair (Cs1, Cf1) — samples on phi1, amplifies on phi2
+Xsw_s1a vin   phi1 ns1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_s1b vdac1 phi2 ns1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cs1 ns1_b nsum1 200f
+Xsw_f1a vin   phi1 nf1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_f1b vout  phi2 nf1_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cf1 nf1_b nsum1 200f
+Xsw_z1 nsum1 phi1 vcm avss sky130_fd_pr__nfet_01v8 w=3.0u l=0.15u nf=1
+Xsw_c1 nsum1 phi2 nsum_ota avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+* Channel 3 capacitor pair (Cs3, Cf3) — samples on phi2, amplifies on phi1
+Xsw_s3a vin   phi2 ns3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_s3b vdac3 phi1 ns3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cs3 ns3_b nsum3 200f
+Xsw_f3a vin   phi2 nf3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Xsw_f3b vout  phi1 nf3_b avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+Cf3 nf3_b nsum3 200f
+Xsw_z3 nsum3 phi2 vcm avss sky130_fd_pr__nfet_01v8 w=3.0u l=0.15u nf=1
+Xsw_c3 nsum3 phi1 nsum_ota avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u nf=2
+* Shared OTA summing-node parasitic Cpar (creates cross-channel memory coupling m13/m31!)
+Cpar_sum nsum_ota avss 40f
+Xota vcm nsum_ota vout avdd avss law2010_fc_ota
+Cload vout avss 150f
+.ends law2010_ds_mdac
+
+* Law, Hurst & Lewis (IEEE JSSC Oct. 2010) 1.5-b/Stage Sub-ADC Double-Tail Dynamic Comparator
+.subckt law2010_comp_latch clk vip vin outp outn avdd avss
+* Stage 1: clocked dynamic preamplifier (d1, d2 precharge to VDD when clk=0, fall when clk=1)
+Xmtail nt clk avss avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.18u nf=2
+Xminp  d1 vip nt avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xminn  d2 vin nt avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xmpr1  d1 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.5u l=0.18u nf=1
+Xmpr2  d2 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.5u l=0.18u nf=1
+* Stage 2: PMOS-driven regenerative latch gated by falling d1/d2 (nMOS reset pulls outp/outn to VSS when clk=0)
+Xms2p  outp d1   avdd avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.18u nf=2
+Xms2n  outn d2   avdd avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.18u nf=2
+Xmlp1  outp outn avdd avdd sky130_fd_pr__pfet_01v8 w=3.5u l=0.18u nf=2
+Xmlp2  outn outp avdd avdd sky130_fd_pr__pfet_01v8 w=3.5u l=0.18u nf=2
+Xmln1  outp outn avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xmln2  outn outp avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.18u nf=2
+Xmrst1 outp d1   avss avss sky130_fd_pr__nfet_01v8 w=2.0u l=0.18u nf=1
+Xmrst2 outn d2   avss avss sky130_fd_pr__nfet_01v8 w=2.0u l=0.18u nf=1
+.ends law2010_comp_latch
+
+.subckt law2010_ti4_top vin vcm phi1 phi2 phi3 phi4 vout13 vout24 q1p q1n q2p q2n avdd avss dvdd dvss
+Xrin vin vin_f avss sky130_fd_pr__res_high_po_5p73 l=8.25 m=4
+Xmdac13 vin_f vcm vcm phi1 phi2 vcm vout13 avdd avss law2010_ds_mdac
+Xmdac24 vin_f vcm vcm phi3 phi4 vcm vout24 avdd avss law2010_ds_mdac
+Xcmp13 phi2 vout13 vcm q1p q1n dvdd dvss law2010_comp_latch
+Xcmp24 phi4 vout24 vcm q2p q2n dvdd dvss law2010_comp_latch
+.ends law2010_ti4_top

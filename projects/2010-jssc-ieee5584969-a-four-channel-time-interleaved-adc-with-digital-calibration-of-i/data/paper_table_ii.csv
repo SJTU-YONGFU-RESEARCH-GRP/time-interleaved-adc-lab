@@ -1,0 +1,7 @@
+metric,without_cal,with_cal,unit
+sndr_8p7mhz,44.8,61.6,dB
+sfdr_8p7mhz,47.3,78.6,dB
+max_inl,1.86,0.72,LSB
+max_dnl,0.83,0.39,LSB
+sndr_43p3mhz,31.2,51.6,dB
+sfdr_43p3mhz,32.3,59.6,dB
