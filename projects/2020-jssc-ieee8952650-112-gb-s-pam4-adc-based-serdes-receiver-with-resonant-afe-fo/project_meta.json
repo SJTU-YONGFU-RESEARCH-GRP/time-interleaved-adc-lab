@@ -3,7 +3,7 @@
   "orig_category": "time-interleaved",
   "slug": "2020-jssc-ieee8952650-112-gb-s-pam4-adc-based-serdes-receiver-with-resonant-afe-fo",
   "tag": "ti_2020_8952650",
-  "skill_version": "1.9.2",
+  "skill_version": "2.0.0",
   "n_bits": 10,
   "fs_hz": 1000000000.0,
   "osr": 1,
@@ -14,5 +14,8 @@
   "rtl_top": "ti_2020_8952650_digital",
   "rtl_yosys_cells": 3,
   "py_sndr_db": 49.49,
-  "calibrated": false
+  "implementation_tier": "T3_canonical_template",
+  "synthetic_artifacts_stripped": true,
+  "paper_mentions_calibration": false,
+  "sky130_cal_verified": false
 }

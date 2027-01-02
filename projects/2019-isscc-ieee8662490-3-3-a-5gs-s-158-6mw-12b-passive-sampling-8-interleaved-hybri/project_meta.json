@@ -3,7 +3,7 @@
   "orig_category": "time-interleaved",
   "slug": "2019-isscc-ieee8662490-3-3-a-5gs-s-158-6mw-12b-passive-sampling-8-interleaved-hybri",
   "tag": "ti_2019_8662490",
-  "skill_version": "1.9.2",
+  "skill_version": "2.0.0",
   "n_bits": 12,
   "fs_hz": 5000000000.0,
   "osr": 1,
@@ -14,5 +14,8 @@
   "rtl_top": "ti_2019_8662490_digital",
   "rtl_yosys_cells": 3,
   "py_sndr_db": 49.51,
-  "calibrated": false
+  "implementation_tier": "T3_canonical_template",
+  "synthetic_artifacts_stripped": true,
+  "paper_mentions_calibration": false,
+  "sky130_cal_verified": false
 }

@@ -3,7 +3,7 @@
   "orig_category": "time-interleaved",
   "slug": "2024-tcas-i-ieee10315223-analysis-of-residual-error-from-amplifier-offset-chopping-in",
   "tag": "ti_2024_10315223",
-  "skill_version": "1.9.2",
+  "skill_version": "2.0.0",
   "n_bits": 10,
   "fs_hz": 1000000000.0,
   "osr": 1,
@@ -14,5 +14,8 @@
   "rtl_top": "ti_2024_10315223_digital",
   "rtl_yosys_cells": 3,
   "py_sndr_db": 49.5,
-  "calibrated": false
+  "implementation_tier": "T3_canonical_template",
+  "synthetic_artifacts_stripped": true,
+  "paper_mentions_calibration": false,
+  "sky130_cal_verified": false
 }

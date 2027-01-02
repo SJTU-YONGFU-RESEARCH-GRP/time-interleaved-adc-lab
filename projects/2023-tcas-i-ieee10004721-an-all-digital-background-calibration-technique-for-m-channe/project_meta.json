@@ -2,7 +2,7 @@
   "repo": "time-interleaved-adc",
   "slug": "2023-tcas-i-ieee10004721-an-all-digital-background-calibration-technique-for-m-channe",
   "tag": "ti_2023_10004721",
-  "skill_version": "1.9.2",
+  "skill_version": "2.0.0",
   "n_bits": 10,
   "fs_hz": 2000000000.0,
   "osr": 1,
@@ -13,5 +13,8 @@
   "rtl_top": "ti_2023_10004721_digital",
   "rtl_yosys_cells": 3,
   "py_sndr_db": 44.75,
-  "calibrated": true
+  "implementation_tier": "T3_canonical_template",
+  "synthetic_artifacts_stripped": true,
+  "paper_mentions_calibration": true,
+  "sky130_cal_verified": false
 }

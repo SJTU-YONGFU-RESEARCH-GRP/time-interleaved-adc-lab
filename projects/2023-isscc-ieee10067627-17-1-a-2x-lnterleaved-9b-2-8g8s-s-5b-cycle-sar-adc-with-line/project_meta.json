@@ -3,7 +3,7 @@
   "orig_category": "sar-adc, time-interleaved",
   "slug": "2023-isscc-ieee10067627-17-1-a-2x-lnterleaved-9b-2-8g8s-s-5b-cycle-sar-adc-with-line",
   "tag": "ti_2023_10067627",
-  "skill_version": "1.9.2",
+  "skill_version": "2.0.0",
   "n_bits": 9,
   "fs_hz": 3000000000.0,
   "osr": 1,
@@ -14,5 +14,8 @@
   "rtl_top": "ti_2023_10067627_digital",
   "rtl_yosys_cells": 3,
   "py_sndr_db": 49.28,
-  "calibrated": true
+  "implementation_tier": "T3_canonical_template",
+  "synthetic_artifacts_stripped": true,
+  "paper_mentions_calibration": true,
+  "sky130_cal_verified": false
 }

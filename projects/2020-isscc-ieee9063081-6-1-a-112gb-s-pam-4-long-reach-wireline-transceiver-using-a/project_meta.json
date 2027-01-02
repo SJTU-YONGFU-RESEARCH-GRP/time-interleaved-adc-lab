@@ -3,7 +3,7 @@
   "orig_category": "sar-adc, time-interleaved",
   "slug": "2020-isscc-ieee9063081-6-1-a-112gb-s-pam-4-long-reach-wireline-transceiver-using-a",
   "tag": "ti_2020_9063081",
-  "skill_version": "1.9.2",
+  "skill_version": "2.0.0",
   "n_bits": 10,
   "fs_hz": 1000000000.0,
   "osr": 1,
@@ -14,5 +14,8 @@
   "rtl_top": "ti_2020_9063081_digital",
   "rtl_yosys_cells": 3,
   "py_sndr_db": 49.46,
-  "calibrated": false
+  "implementation_tier": "T3_canonical_template",
+  "synthetic_artifacts_stripped": true,
+  "paper_mentions_calibration": false,
+  "sky130_cal_verified": false
 }

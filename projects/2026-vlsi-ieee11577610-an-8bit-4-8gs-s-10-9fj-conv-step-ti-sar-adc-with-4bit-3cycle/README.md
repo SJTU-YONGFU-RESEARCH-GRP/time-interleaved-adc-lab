@@ -1,8 +1,11 @@
 # An 8Bit 4.8GS/s 10.9fJ/Conv.-Step TI-SAR ADC with 4Bit/3Cycle Ping-Pong Architecture and Data-Driven Zero-Overhead Background Calibration
 
-![Verification](https://img.shields.io/badge/Verification-Python%20%7C%20Spectre%20VA%20%7C%20Sky130%20%7C%20RTL-2ea44f)
+![Tier](https://img.shields.io/badge/Tier-T3%20Canonical%20Template-e08e0b)
+![Verified](https://img.shields.io/badge/Verified-Python%20%7C%20Sky130%20Top%20Tran%20%7C%20RTL-00629B)
 ![Architecture](https://img.shields.io/badge/Architecture-Time--Interleaved%20ADC-0033cc)
-![Standard](https://img.shields.io/badge/RSI-v1.9.2-00629B)
+![Standard](https://img.shields.io/badge/RSI-v2.0.0-00629B)
+
+> **Tier Notice (`T3 — Canonical Template`):** This project runs a genuine **Cadence Spectre Sky130 `01v8` BSIM4** transient on a canonical family top-level netlist (`spice/*_top.spice`), an `iverilog`/`yosys`-verified canonical RTL block (`rtl/*.v`), and a Python behavioral baseline (`src/*.py`). It is **not** a paper-specific full-array transistor reproduction; copied comparator PVT/MC sweeps, hardcoded transient-noise rows, synthetic `va_spectrum.csv`, and synthetic calibration ratios were removed under **RSI `v2.0.0`**.
 
 ## 1. Overview
 
@@ -15,18 +18,6 @@
 ![erbw_sndr_vs_fin.svg](figures/erbw_sndr_vs_fin.svg)
 
 ![py_spectrum.svg](figures/py_spectrum.svg)
-
-![sky130_comp_delay_vs_dv.svg](figures/sky130_comp_delay_vs_dv.svg)
-
-![sky130_comp_wc_mc_histogram.svg](figures/sky130_comp_wc_mc_histogram.svg)
-
-![sky130_dnl_after.svg](figures/sky130_dnl_after.svg)
-
-![sky130_dnl_before.svg](figures/sky130_dnl_before.svg)
-
-![sky130_inl_after.svg](figures/sky130_inl_after.svg)
-
-![sky130_inl_before.svg](figures/sky130_inl_before.svg)
 
 ![sky130_layout_ready_wave.svg](figures/sky130_layout_ready_wave.svg)
 
