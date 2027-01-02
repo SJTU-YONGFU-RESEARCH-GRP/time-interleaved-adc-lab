@@ -1,0 +1,33 @@
+* Chen & Pileggi (JSSC Dec. 2014, ieee6951454) Sky130 01v8 Fig. 18 Digitally Controlled Delay Line & T/H Skew Stage
+* 4-bit binary MOS-varactor delay cell aligns sampling clock edges across 8 TI channels!
+
+.subckt chen2014ti_delay_cell clkin clkout b3 b2 b1 b0 avdd avss
+* 2-stage CMOS inverter buffer with 4-bit switched capacitive load (digitally programmable skew alignment!)
+Xmp1 n1 clkin avdd avdd sky130_fd_pr__pfet_01v8 w=8.0u l=0.15u
+Xmn1 n1 clkin avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+* 4-bit binary switched load capacitors on internal node n1
+Xs3 n1 b3 c3 avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+C3  c3 avss 80f
+Xs2 n1 b2 c2 avss sky130_fd_pr__nfet_01v8 w=2.0u l=0.15u
+C2  c2 avss 40f
+Xs1 n1 b1 c1 avss sky130_fd_pr__nfet_01v8 w=1.0u l=0.15u
+C1  c1 avss 20f
+Xs0 n1 b0 c0 avss sky130_fd_pr__nfet_01v8 w=0.5u l=0.15u
+C0  c0 avss 10f
+Xmp2 clkout n1 avdd avdd sky130_fd_pr__pfet_01v8 w=12.0u l=0.15u
+Xmn2 clkout n1 avss avss sky130_fd_pr__nfet_01v8 w=6.0u  l=0.15u
+.ends chen2014ti_delay_cell
+
+.subckt chen2014ti_tdc_top clkin clkout b3 b2 b1 b0 avdd avss
+Xdl clkin clkout b3 b2 b1 b0 avdd avss chen2014ti_delay_cell
+Cl  clkout avss 20f
+.ends chen2014ti_tdc_top
+
+.subckt chen2014ti_noise_stage vip vin outp outn avdd avss
+Vbias vb avss DC 0.74
+Xmt tail vb avss avss sky130_fd_pr__nfet_01v8 w=14.0u l=0.40u
+Xm1 outp vip tail avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.20u
+Xm2 outn vin tail avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.20u
+Xrl1 avdd outp avss sky130_fd_pr__res_high_po_5p73 l=24.0
+Xrl2 avdd outn avss sky130_fd_pr__res_high_po_5p73 l=24.0
+.ends chen2014ti_noise_stage

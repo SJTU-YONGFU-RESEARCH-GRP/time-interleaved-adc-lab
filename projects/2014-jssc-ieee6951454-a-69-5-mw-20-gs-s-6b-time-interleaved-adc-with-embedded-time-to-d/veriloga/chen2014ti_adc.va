@@ -1,0 +1,35 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+// Chen & Pileggi (IEEE JSSC Dec. 2014, ieee6951454) 20-GS/s 6-b 8-Ch TI-ADC w/ Embedded TDC Cal
+module chen2014ti_adc(vin, clk, vout_uncal, vout_cal);
+  input vin, clk;
+  output vout_uncal, vout_cal;
+  electrical vin, clk, vout_uncal, vout_cal;
+
+  integer ch, qu, qc;
+  real v, dv_dt, v_prev, skew_u, off_u, vu, vc, yu, yc;
+  parameter real DT = 50.0e-12; // 20 GS/s
+
+  analog begin
+    @(initial_step) begin
+      ch = 0; v_prev = 0.0; yu = 0.0; yc = 0.0;
+    end
+    @(cross(V(clk) - 0.9, +1)) begin
+      v = V(vin);
+      dv_dt = (v - v_prev) / DT;
+      v_prev = v;
+      if (ch % 2 == 0) begin skew_u = 3.6e-12; off_u = 0.025; end
+      else begin skew_u = -3.4e-12; off_u = -0.025; end
+      vu = v + dv_dt * skew_u + off_u;
+      vc = v;
+      qu = floor((vu + 0.5) * 63.0 + 0.5); if (qu < 0) qu = 0; if (qu > 63) qu = 63;
+      qc = floor((vc + 0.5) * 63.0 + 0.5); if (qc < 0) qc = 0; if (qc > 63) qc = 63;
+      yu = (qu / 63.0) - 0.5;
+      yc = (qc / 63.0) - 0.5;
+      ch = (ch + 1) % 8;
+    end
+    V(vout_uncal) <+ transition(yu, 0.0, 5p, 5p);
+    V(vout_cal)   <+ transition(yc, 0.0, 5p, 5p);
+  end
+endmodule

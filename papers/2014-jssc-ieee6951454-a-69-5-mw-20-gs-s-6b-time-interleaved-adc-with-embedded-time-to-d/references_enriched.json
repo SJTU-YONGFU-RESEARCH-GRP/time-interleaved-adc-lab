@@ -1,0 +1,191 @@
+[
+  {
+    "index": 1,
+    "raw": "M. Harwood, N. Warke, R. Simpson, T. Leslie, A. Amerasekera, S. Batty, D. Colman, E. Carr, V. Gopinathan, S. Hubbins, P. Hunt, A. Joy, P. Khandelwal, B. Killips, T. Krause, S. Lytollis, A. Pickering, M. Saxton, D. Sebastio, G. Swanson, A. Szczepanek, T. Ward, J. Williams, R. Williams, and T. Willwerth, \"A 12.5 Gb/s SerDes in 65 nm CMOS using a baud-rate ADC with digital receiver equalization and clock recovery,\" in *IEEE ISSCC Dig. Tech. Papers*, 2007, pp. 436\u2013437.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=M.+Harwood%2C+N.+Warke%2C+R.+Simpson%2C+T.+Leslie%2C+A.+Amerasekera%2C+S.+Batty%2C+D.+Colman%2C+E.+Carr%2C+V.+Gopinathan%2C+S.+Hubbins%2C+P.+Hunt%2C+A.+Joy%2C+P.+Khandelwal%2C+B.+Killips%2C+T.+Krause%2C+S.+Lytollis%2C+A.+Pickering%2C+M.+Saxton%2C+D.+Sebastio%2C+G.+Swanson%2C+A.+Szczepanek%2C+T.+Ward%2C+J.+Williams%2C+R.+Williams%2C+and+T.+Willwerth%2C+%22A+12.5+Gb%2Fs+SerDes+in+65+nm+CMOS+using+a+baud-rate+ADC+with+digital+receiver+equalization+and+clock+recovery%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2007%2C+pp.+436%E2%80%93437.&rows=1"
+  },
+  {
+    "index": 2,
+    "raw": "O. E. Agazzi, M. R. Hueda, D. E. Crivelli, H. S. Carrer, A. Nazemi, G. Luna, F. Ramos, R. L\u00f3pez, C. Grace, B. Kobeissy, C. Abidin, M. Kazemi, M. Kargar, C. Marquez, S. Ramprasad, F. Bollo, V. Posse, S. Wang, G. Asmanis, G. Eaton, N. Swenson, T. Lindsay, and P. Voois, \"A 90 nm CMOS DSP MLSD transceiver with integrated AFE for electronic dispersion compensation of multimode optical fibers at 10 Gb/s,\" *IEEE J. Solid-State Circuits*, vol. 43, no. 12, pp. 2939\u20132957, Dec. 2008.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=O.+E.+Agazzi%2C+M.+R.+Hueda%2C+D.+E.+Crivelli%2C+H.+S.+Carrer%2C+A.+Nazemi%2C+G.+Luna%2C+F.+Ramos%2C+R.+L%C3%B3pez%2C+C.+Grace%2C+B.+Kobeissy%2C+C.+Abidin%2C+M.+Kazemi%2C+M.+Kargar%2C+C.+Marquez%2C+S.+Ramprasad%2C+F.+Bollo%2C+V.+Posse%2C+S.+Wang%2C+G.+Asmanis%2C+G.+Eaton%2C+N.+Swenson%2C+T.+Lindsay%2C+and+P.+Voois%2C+%22A+90+nm+CMOS+DSP+MLSD+transceiver+with+integrated+AFE+for+electronic+dispersion+compensation+of+multimode+optical+fibers+at+10+Gb%2Fs%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+43%2C+no.+12%2C+pp.+2939%E2%80%932957%2C+Dec.+2008.&rows=1"
+  },
+  {
+    "index": 3,
+    "raw": "J. Cao, B. Zhang, U. Singh, D. Cui, A. Vasani, A. Garg, W. Zhang, N. Kocaman, D. Pi, B. Raghavan, H. Pan, I. Fujimori, and A. Momtaz, \"A 500 mW ADC-based CMOS AFE with digital calibration for 10 Gb/s serial links over KR-backplane and multimode fiber,\" *IEEE J. Solid-State Circuits*, vol. 45, no. 6, pp. 1172\u20131185, Jun. 2010.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=J.+Cao%2C+B.+Zhang%2C+U.+Singh%2C+D.+Cui%2C+A.+Vasani%2C+A.+Garg%2C+W.+Zhang%2C+N.+Kocaman%2C+D.+Pi%2C+B.+Raghavan%2C+H.+Pan%2C+I.+Fujimori%2C+and+A.+Momtaz%2C+%22A+500+mW+ADC-based+CMOS+AFE+with+digital+calibration+for+10+Gb%2Fs+serial+links+over+KR-backplane+and+multimode+fiber%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+45%2C+no.+6%2C+pp.+1172%E2%80%931185%2C+Jun.+2010.&rows=1"
+  },
+  {
+    "index": 4,
+    "raw": "A. Varzaghani, A. Kasapi, D. N. Loizos, S.-H. Paik, S. Verma, S. Zogopoulos, and S. Sidiropoulos, \"A 10.3-GS/s, 6-Bit Flash ADC for 10G Ethernet Applications,\" *IEEE J. Solid-State Circuits*, vol. 48, no. 12, pp. 3038\u20133048, Dec. 2013.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=A.+Varzaghani%2C+A.+Kasapi%2C+D.+N.+Loizos%2C+S.-H.+Paik%2C+S.+Verma%2C+S.+Zogopoulos%2C+and+S.+Sidiropoulos%2C+%22A+10.3-GS%2Fs%2C+6-Bit+Flash+ADC+for+10G+Ethernet+Applications%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+48%2C+no.+12%2C+pp.+3038%E2%80%933048%2C+Dec.+2013.&rows=1"
+  },
+  {
+    "index": 5,
+    "raw": "K. Poulton, R. Neff, B. Setterberg, B. Wuppermann, T. Kopley, R. Jewett, J. Pernillo, C. Tan, and A. Montijo, \"A 20 GS/s 8b ADC with a 1 MB memory in 0.18 \u03bcm CMOS,\" in *IEEE ISSCC Dig. Tech. Papers*, 2003, pp. 318\u2013319.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=K.+Poulton%2C+R.+Neff%2C+B.+Setterberg%2C+B.+Wuppermann%2C+T.+Kopley%2C+R.+Jewett%2C+J.+Pernillo%2C+C.+Tan%2C+and+A.+Montijo%2C+%22A+20+GS%2Fs+8b+ADC+with+a+1+MB+memory+in+0.18+%CE%BCm+CMOS%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2003%2C+pp.+318%E2%80%93319.&rows=1"
+  },
+  {
+    "index": 6,
+    "raw": "P. Schvan, J. Bach, C. Falt, P. Flemke, R. Gibbins, Y. Greshishchev, N. Ben-Hamida, D. Pollex, J. Sitch, S.-C. Wang, and J. Wolczanski, \"A 24 GS/s 6b ADC in 90 nm CMOS,\" in *IEEE ISSCC Dig. Tech. Papers*, 2008, pp. 544\u2013545.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=P.+Schvan%2C+J.+Bach%2C+C.+Falt%2C+P.+Flemke%2C+R.+Gibbins%2C+Y.+Greshishchev%2C+N.+Ben-Hamida%2C+D.+Pollex%2C+J.+Sitch%2C+S.-C.+Wang%2C+and+J.+Wolczanski%2C+%22A+24+GS%2Fs+6b+ADC+in+90+nm+CMOS%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2008%2C+pp.+544%E2%80%93545.&rows=1"
+  },
+  {
+    "index": 7,
+    "raw": "Y. M. Greshishchev, J. Aguirre, M. Besson, R. Gibbins, C. Falt, P. Flemke, N. Ben-Hamida, D. Pollex, P. Schvan, and S.-C. Wang, \"A 40 GS/s 6b ADC in 65 nm CMOS,\" in *IEEE ISSCC Dig. Tech. Papers*, 2010, pp. 390\u2013391.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=Y.+M.+Greshishchev%2C+J.+Aguirre%2C+M.+Besson%2C+R.+Gibbins%2C+C.+Falt%2C+P.+Flemke%2C+N.+Ben-Hamida%2C+D.+Pollex%2C+P.+Schvan%2C+and+S.-C.+Wang%2C+%22A+40+GS%2Fs+6b+ADC+in+65+nm+CMOS%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2010%2C+pp.+390%E2%80%93391.&rows=1"
+  },
+  {
+    "index": 8,
+    "raw": "I. Dedic, \"56 Gs/s ADC: Enabling 100 GbE,\" in *Proc. Opt. Fiber Commun. Conf.*, 2010, pp. 1\u20133.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=I.+Dedic%2C+%2256+Gs%2Fs+ADC%3A+Enabling+100+GbE%2C%22+in+%2AProc.+Opt.+Fiber+Commun.+Conf.%2A%2C+2010%2C+pp.+1%E2%80%933.&rows=1"
+  },
+  {
+    "index": 9,
+    "raw": "P. Bower and I. Dedic, \"High speed converters and DSP for 100G and beyond,\" *Optical Fiber Technology*, vol. 17, no. 5, pp. 464\u2013471, Oct. 2011.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=P.+Bower+and+I.+Dedic%2C+%22High+speed+converters+and+DSP+for+100G+and+beyond%2C%22+%2AOptical+Fiber+Technology%2A%2C+vol.+17%2C+no.+5%2C+pp.+464%E2%80%93471%2C+Oct.+2011.&rows=1"
+  },
+  {
+    "index": 10,
+    "raw": "E. Janssen, K. Doris, A. Zanikopoulos, A. Murroni, G. van der Weide, Y. Lin, L. Alvado, F. Darthenay, and Y. Fregeais, \"An 11b 3.6 GS/s Time-Interleaved SAR ADC in 65 nm,\" in *IEEE ISSCC Dig. Tech. Papers*, 2013, pp. 464\u2013465.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=E.+Janssen%2C+K.+Doris%2C+A.+Zanikopoulos%2C+A.+Murroni%2C+G.+van+der+Weide%2C+Y.+Lin%2C+L.+Alvado%2C+F.+Darthenay%2C+and+Y.+Fregeais%2C+%22An+11b+3.6+GS%2Fs+Time-Interleaved+SAR+ADC+in+65+nm%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2013%2C+pp.+464%E2%80%93465.&rows=1"
+  },
+  {
+    "index": 11,
+    "raw": "B. Setterberg, K. Poulton, S. Ray, D. J. Huber, V. Abramzon, G. Steinbach, J. P. Keane, B. Wuppermann, M. Clayson, M. Martin, R. Pasha, E. Peeters, A. Jacobs, F. Demarsin, A. Al-Adnani, and P. Brandt, \"A 14b 2.5 GS/s 8-way-interleaved pipelined ADC with background calibration and digital dynamic linearity correction,\" in *IEEE ISSCC Dig. Tech. Papers*, 2013, pp. 466\u2013467.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=B.+Setterberg%2C+K.+Poulton%2C+S.+Ray%2C+D.+J.+Huber%2C+V.+Abramzon%2C+G.+Steinbach%2C+J.+P.+Keane%2C+B.+Wuppermann%2C+M.+Clayson%2C+M.+Martin%2C+R.+Pasha%2C+E.+Peeters%2C+A.+Jacobs%2C+F.+Demarsin%2C+A.+Al-Adnani%2C+and+P.+Brandt%2C+%22A+14b+2.5+GS%2Fs+8-way-interleaved+pipelined+ADC+with+background+calibration+and+digital+dynamic+linearity+correction%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2013%2C+pp.+466%E2%80%93467.&rows=1"
+  },
+  {
+    "index": 12,
+    "raw": "M. El-Chammas and B. Murmann, \"A 12 GS/s 81-mW 5-bit time-interleaved flash ADC with background timing skew calibration,\" *IEEE J. Solid-State Circuits*, vol. 46, no. 4, pp. 838\u2013847, Apr. 2011.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=M.+El-Chammas+and+B.+Murmann%2C+%22A+12+GS%2Fs+81-mW+5-bit+time-interleaved+flash+ADC+with+background+timing+skew+calibration%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+46%2C+no.+4%2C+pp.+838%E2%80%93847%2C+Apr.+2011.&rows=1"
+  },
+  {
+    "index": 13,
+    "raw": "C.-C. Huang, C.-Y. Wang, and J.-T. Wu, \"A CMOS 6-bit 16-GS/s time-interleaved ADC using digital background calibration techniques,\" *IEEE J. Solid-State Circuits*, vol. 46, no. 4, pp. 848\u2013858, Apr. 2011.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=C.-C.+Huang%2C+C.-Y.+Wang%2C+and+J.-T.+Wu%2C+%22A+CMOS+6-bit+16-GS%2Fs+time-interleaved+ADC+using+digital+background+calibration+techniques%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+46%2C+no.+4%2C+pp.+848%E2%80%93858%2C+Apr.+2011.&rows=1"
+  },
+  {
+    "index": 14,
+    "raw": "M. J. M. Pelgrom, A. C. J. Duinmaijer, and A. P. G. Welbers, \"Matching properties of MOS transistors,\" *IEEE J. Solid-State Circuits*, vol. 24, no. 5, pp. 1433\u20131439, Oct. 1989.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=M.+J.+M.+Pelgrom%2C+A.+C.+J.+Duinmaijer%2C+and+A.+P.+G.+Welbers%2C+%22Matching+properties+of+MOS+transistors%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+24%2C+no.+5%2C+pp.+1433%E2%80%931439%2C+Oct.+1989.&rows=1"
+  },
+  {
+    "index": 15,
+    "raw": "M. P. Flynn, C. Donovan, and L. Sattler, \"Digital calibration incorporating redundancy of flash ADCs,\" *IEEE Trans. Circuits Syst. II, Analog Digit. Signal Process.*, vol. 50, no. 5, pp. 205\u2013213, May 2003.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=M.+P.+Flynn%2C+C.+Donovan%2C+and+L.+Sattler%2C+%22Digital+calibration+incorporating+redundancy+of+flash+ADCs%2C%22+%2AIEEE+Trans.+Circuits+Syst.+II%2C+Analog+Digit.+Signal+Process.%2A%2C+vol.+50%2C+no.+5%2C+pp.+205%E2%80%93213%2C+May+2003.&rows=1"
+  },
+  {
+    "index": 16,
+    "raw": "G. Keskin, J. Proesel, J.-O. Plouchart, and L. Pileggi, \"Exploiting combinatorial redundancy for offset calibration in flash ADCs,\" *IEEE J. Solid-State Circuits*, vol. 46, no. 8, pp. 1904\u20131918, Aug. 2011.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=G.+Keskin%2C+J.+Proesel%2C+J.-O.+Plouchart%2C+and+L.+Pileggi%2C+%22Exploiting+combinatorial+redundancy+for+offset+calibration+in+flash+ADCs%2C%22+%2AIEEE+J.+Solid-State+Circuits%2A%2C+vol.+46%2C+no.+8%2C+pp.+1904%E2%80%931918%2C+Aug.+2011.&rows=1"
+  },
+  {
+    "index": 17,
+    "raw": "G. Van der Plas, S. Decoutere, and S. Donnay, \"A 0.16 pJ/conversion-step 2.5 mW 1.25 GS/s 4b ADC in a 90 nm digital CMOS process,\" in *IEEE ISSCC Dig. Tech. Papers*, 2006, pp. 566\u2013567.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=G.+Van+der+Plas%2C+S.+Decoutere%2C+and+S.+Donnay%2C+%22A+0.16+pJ%2Fconversion-step+2.5+mW+1.25+GS%2Fs+4b+ADC+in+a+90+nm+digital+CMOS+process%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2006%2C+pp.+566%E2%80%93567.&rows=1"
+  },
+  {
+    "index": 18,
+    "raw": "A. Nikoozadeh and B. Murmann, \"An analysis of latch comparator offset due to load capacitor mismatch,\" *IEEE Trans. Circuits Syst. II, Exp. Briefs*, vol. 53, no. 12, pp. 1398\u20131402, Dec. 2006.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=A.+Nikoozadeh+and+B.+Murmann%2C+%22An+analysis+of+latch+comparator+offset+due+to+load+capacitor+mismatch%2C%22+%2AIEEE+Trans.+Circuits+Syst.+II%2C+Exp.+Briefs%2A%2C+vol.+53%2C+no.+12%2C+pp.+1398%E2%80%931402%2C+Dec.+2006.&rows=1"
+  },
+  {
+    "index": 19,
+    "raw": "V. H.-C. Chen and L. Pileggi, \"An 8.5 mW 5 GS/s 6b Flash ADC with dynamic offset calibration in 32 nm CMOS SOI,\" in *Symp. VLSI Circuits Dig. Tech. Papers*, 2013, pp. 264\u2013265.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=V.+H.-C.+Chen+and+L.+Pileggi%2C+%22An+8.5+mW+5+GS%2Fs+6b+Flash+ADC+with+dynamic+offset+calibration+in+32+nm+CMOS+SOI%2C%22+in+%2ASymp.+VLSI+Circuits+Dig.+Tech.+Papers%2A%2C+2013%2C+pp.+264%E2%80%93265.&rows=1"
+  },
+  {
+    "index": 20,
+    "raw": "V. H.-C. Chen and L. Pileggi, \"A 69.5 mW 20 GS/s 6b time-interleaved ADC with embedded time-to-digital calibration in 32 nm CMOS SOI,\" in *IEEE ISSCC Dig. Tech. Papers*, 2014, pp. 380\u2013381.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=V.+H.-C.+Chen+and+L.+Pileggi%2C+%22A+69.5+mW+20+GS%2Fs+6b+time-interleaved+ADC+with+embedded+time-to-digital+calibration+in+32+nm+CMOS+SOI%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2014%2C+pp.+380%E2%80%93381.&rows=1"
+  },
+  {
+    "index": 21,
+    "raw": "S. Weaver, B. Hershberg, and U.-K. Moon, \"Digitally synthesized stochastic flash ADC using only standard digital cells,\" in *Symp. VLSI Circuits Dig. Tech. Papers*, 2011, pp. 266\u2013267.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=S.+Weaver%2C+B.+Hershberg%2C+and+U.-K.+Moon%2C+%22Digitally+synthesized+stochastic+flash+ADC+using+only+standard+digital+cells%2C%22+in+%2ASymp.+VLSI+Circuits+Dig.+Tech.+Papers%2A%2C+2011%2C+pp.+266%E2%80%93267.&rows=1"
+  },
+  {
+    "index": 22,
+    "raw": "E. Alpman, H. Lakdawala, L. R. Carley, and K. Soumyanath, \"A 1.1 V 50 mW 2.5 GS/s 7b time-interleaved C-2C SAR ADC in 45 nm LP digital CMOS,\" in *IEEE ISSCC Dig. Tech. Papers*, 2009, pp. 76\u201377.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=E.+Alpman%2C+H.+Lakdawala%2C+L.+R.+Carley%2C+and+K.+Soumyanath%2C+%22A+1.1+V+50+mW+2.5+GS%2Fs+7b+time-interleaved+C-2C+SAR+ADC+in+45+nm+LP+digital+CMOS%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2009%2C+pp.+76%E2%80%9377.&rows=1"
+  },
+  {
+    "index": 23,
+    "raw": "D. Crivelli, M. Hueda, H. Carrer, J. Zachan, V. Gutnik, M. Del Barco, R. Lopez, G. Hatcher, J. Finochietto, M. Yeo, A. Chartrand, N. Swenson, P. Voois, and O. Agazzi, \"A 40 nm CMOS Single-Chip 50 Gb/s DP-QPSK/BPSK Transceiver With Electronic Dispersion Compensation for Coherent Optical Channels,\" in *IEEE ISSCC Dig. Tech. Papers*, 2012, pp. 328\u2013329.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=D.+Crivelli%2C+M.+Hueda%2C+H.+Carrer%2C+J.+Zachan%2C+V.+Gutnik%2C+M.+Del+Barco%2C+R.+Lopez%2C+G.+Hatcher%2C+J.+Finochietto%2C+M.+Yeo%2C+A.+Chartrand%2C+N.+Swenson%2C+P.+Voois%2C+and+O.+Agazzi%2C+%22A+40+nm+CMOS+Single-Chip+50+Gb%2Fs+DP-QPSK%2FBPSK+Transceiver+With+Electronic+Dispersion+Compensation+for+Coherent+Optical+Channels%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2012%2C+pp.+328%E2%80%93329.&rows=1"
+  },
+  {
+    "index": 24,
+    "raw": "L. Kull, T. Toifl, M. Schmatz, P. A. Francese, C. Menolfi, M. Braendli, M. Kossel, T. Morf, T. M. Andersen, and Y. Leblebici, \"A 35 mW 8b 8.8 GS/s SAR ADC with Low-Power Capacitive Reference Buffers in 32 nm Digital SOI CMOS,\" in *Symp. VLSI Circuits Dig. Tech. Papers*, 2013, pp. 260\u2013261.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=L.+Kull%2C+T.+Toifl%2C+M.+Schmatz%2C+P.+A.+Francese%2C+C.+Menolfi%2C+M.+Braendli%2C+M.+Kossel%2C+T.+Morf%2C+T.+M.+Andersen%2C+and+Y.+Leblebici%2C+%22A+35+mW+8b+8.8+GS%2Fs+SAR+ADC+with+Low-Power+Capacitive+Reference+Buffers+in+32+nm+Digital+SOI+CMOS%2C%22+in+%2ASymp.+VLSI+Circuits+Dig.+Tech.+Papers%2A%2C+2013%2C+pp.+260%E2%80%93261.&rows=1"
+  },
+  {
+    "index": 25,
+    "raw": "L. Kull, T. Toifl, M. Schmatz, P. A. Francese, C. Menolfi, M. Braendli, M. Kossel, T. Morf, T. M. Andersen, and Y. Leblebici, \"A 90 GS/s 8b 667 mW 64 Interleaved SAR ADC in 32 nm Digital SOI,\" in *IEEE ISSCC Dig. Tech. Papers*, 2014, pp. 378\u2013379.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=L.+Kull%2C+T.+Toifl%2C+M.+Schmatz%2C+P.+A.+Francese%2C+C.+Menolfi%2C+M.+Braendli%2C+M.+Kossel%2C+T.+Morf%2C+T.+M.+Andersen%2C+and+Y.+Leblebici%2C+%22A+90+GS%2Fs+8b+667+mW+64+Interleaved+SAR+ADC+in+32+nm+Digital+SOI%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2014%2C+pp.+378%E2%80%93379.&rows=1"
+  },
+  {
+    "index": 26,
+    "raw": "S. L. Tual, P. N. Singh, C. Curis, and P. Dautriche, \"A 20 GHz-BW 6b 10 GS/s 32 mW Time-Interleaved SAR ADC with Master T&H in 28 nm UTBB FDSOI,\" in *IEEE ISSCC Dig. Tech. Papers*, 2014, pp. 382\u2013383.",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=S.+L.+Tual%2C+P.+N.+Singh%2C+C.+Curis%2C+and+P.+Dautriche%2C+%22A+20+GHz-BW+6b+10+GS%2Fs+32+mW+Time-Interleaved+SAR+ADC+with+Master+T%26H+in+28+nm+UTBB+FDSOI%2C%22+in+%2AIEEE+ISSCC+Dig.+Tech.+Papers%2A%2C+2014%2C+pp.+382%E2%80%93383.&rows=1"
+  },
+  {
+    "index": 27,
+    "raw": "B. Murmann, \"ADC Performance Survey 1997\u20132014,\" [Online]. Available: http://www.stanford.edu/~murmann/adcsurvey.html",
+    "doi": null,
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://api.crossref.org/works?query.bibliographic=B.+Murmann%2C+%22ADC+Performance+Survey+1997%E2%80%932014%2C%22+%5BOnline%5D.+Available%3A+http%3A%2F%2Fwww.stanford.edu%2F~murmann%2Fadcsurvey.html&rows=1"
+  }
+]

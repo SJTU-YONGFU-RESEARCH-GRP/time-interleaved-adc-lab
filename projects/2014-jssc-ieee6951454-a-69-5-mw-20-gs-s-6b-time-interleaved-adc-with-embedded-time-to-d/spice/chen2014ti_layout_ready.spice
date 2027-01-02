@@ -1,0 +1,9 @@
+* Chen & Pileggi (JSSC Dec. 2014, ieee6951454) Layout-Ready Sky130 01v8 Embedded-TDC Delay-Line Macro
+.subckt chen2014ti_dummy_cell avdd avss
+Xdum avss avss avss avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.15u
+.ends chen2014ti_dummy_cell
+
+.subckt chen2014ti_layout_ready clkin clkout b3 b2 b1 b0 avdd avss dvdd dvss
+Xcore clkin clkout b3 b2 b1 b0 avdd avss chen2014ti_tdc_top
+Xdum  avdd avss chen2014ti_dummy_cell
+.ends chen2014ti_layout_ready

@@ -1,0 +1,15 @@
+* Chen & Pileggi (JSSC Dec. 2014, ieee6951454) Sky130 01v8 Fig. 16 Gain-Enhanced High-Speed Dynamic Comparator
+.subckt chen2014ti_comp clk vip vin outp outn avdd avss
+* High-speed StrongARM latch with minimum-L input devices (2.5 GS/s per sub-ADC, 6-of-12 selectable pair!)
+Xtail nt  clk avss avss sky130_fd_pr__nfet_01v8 w=11.0u l=0.15u
+Xin1  n1  vip nt   avss sky130_fd_pr__nfet_01v8 w=9.5u  l=0.15u
+Xin2  n2  vin nt   avss sky130_fd_pr__nfet_01v8 w=9.5u  l=0.15u
+Xln1  outp outn n1 avss sky130_fd_pr__nfet_01v8 w=4.5u  l=0.15u
+Xln2  outn outp n2 avss sky130_fd_pr__nfet_01v8 w=4.5u  l=0.15u
+Xlp1  outp outn avdd avdd sky130_fd_pr__pfet_01v8 w=5.5u l=0.15u
+Xlp2  outn outp avdd avdd sky130_fd_pr__pfet_01v8 w=5.5u l=0.15u
+Xrp1  n1   clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.8u l=0.15u
+Xrp2  n2   clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.8u l=0.15u
+Xrp3  outp clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.8u l=0.15u
+Xrp4  outn clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.8u l=0.15u
+.ends chen2014ti_comp

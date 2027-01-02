@@ -1,0 +1,355 @@
+{
+  "pdf": "/home/yongfu/proj/adda-lab/papers/2014-jssc-ieee6951454-a-69-5-mw-20-gs-s-6b-time-interleaved-adc-with-embedded-time-to-d/paper.pdf",
+  "page_count": 11,
+  "figure_caption_count": 21,
+  "unique_figure_numbers": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "4",
+    "5",
+    "7",
+    "8",
+    "9"
+  ],
+  "table_caption_count": 1,
+  "unique_table_numbers": [
+    "I"
+  ],
+  "figures": [
+    {
+      "number": "1",
+      "caption": "Time-interleaved ADC architecture.",
+      "page": 2
+    },
+    {
+      "number": "2",
+      "caption": "Dynamic offset calibration.",
+      "page": 2
+    },
+    {
+      "number": "4",
+      "caption": "(a)1/4 LSB as calibration checking window. (b) Applied to eachlevel.",
+      "page": 3
+    },
+    {
+      "number": "5",
+      "caption": "Timing diagram of the calibration algorithm.",
+      "page": 3
+    },
+    {
+      "number": "7",
+      "caption": "Edge detection of the sampling clock.",
+      "page": 4
+    },
+    {
+      "number": "8",
+      "caption": "Block diagram during sampling edge correction.",
+      "page": 4
+    },
+    {
+      "number": "9",
+      "caption": "Aligning clock buffer.",
+      "page": 5
+    },
+    {
+      "number": "10",
+      "caption": "Successful probability of the aligning buffers meeting the timing skewspeci\ufb01cation.",
+      "page": 5
+    },
+    {
+      "number": "11",
+      "caption": "Timing skew calibration for the sampling edge of each sub-ADC.",
+      "page": 5
+    },
+    {
+      "number": "12",
+      "caption": "Architecture of the 6 b time-interleaved ADC.",
+      "page": 5
+    },
+    {
+      "number": "13",
+      "caption": "Structure of the sub-ADC.",
+      "page": 6
+    },
+    {
+      "number": "16",
+      "caption": "Comparator schematic. (a) Gain-enhanced preampli\ufb01er. (b) Regener-ataive latch.",
+      "page": 7
+    },
+    {
+      "number": "17",
+      "caption": "Block diagram of the DLL.",
+      "page": 7
+    },
+    {
+      "number": "18",
+      "caption": "Schematic of the calibration DAC.",
+      "page": 8
+    },
+    {
+      "number": "19",
+      "caption": "Algorithm \ufb02ow of the overall background calibration.",
+      "page": 8
+    },
+    {
+      "number": "20",
+      "caption": "Chip micrograph of the time-interleaved ADC.",
+      "page": 8
+    },
+    {
+      "number": "21",
+      "caption": "Measured single-channel DNL before and after calibration.",
+      "page": 9
+    },
+    {
+      "number": "22",
+      "caption": "Measured output spectrum of8.18 GHz before and aftertiming-skew calibration.",
+      "page": 9
+    },
+    {
+      "number": "23",
+      "caption": "Measured dynamic performance versus input frequency at 20 GS/s.",
+      "page": 9
+    },
+    {
+      "number": "24",
+      "caption": "The performance at high input frequencies degrades due to",
+      "page": 9
+    },
+    {
+      "number": "25",
+      "caption": "Performance comparison with state-of-the-art works.",
+      "page": 9
+    }
+  ],
+  "tables": [
+    {
+      "number": "I",
+      "caption": "PERFORMANCE SUMMARY AND COMPARISON",
+      "page": 10
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text_chars": 6040,
+      "raster_image_count": 0,
+      "figure_captions": [],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 2,
+      "text_chars": 4852,
+      "raster_image_count": 2,
+      "figure_captions": [
+        {
+          "number": "1",
+          "caption": "Time-interleaved ADC architecture.",
+          "page": 2
+        },
+        {
+          "number": "2",
+          "caption": "Dynamic offset calibration.",
+          "page": 2
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 3,
+      "text_chars": 4962,
+      "raster_image_count": 3,
+      "figure_captions": [
+        {
+          "number": "4",
+          "caption": "(a)1/4 LSB as calibration checking window. (b) Applied to eachlevel.",
+          "page": 3
+        },
+        {
+          "number": "5",
+          "caption": "Timing diagram of the calibration algorithm.",
+          "page": 3
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 4,
+      "text_chars": 3965,
+      "raster_image_count": 3,
+      "figure_captions": [
+        {
+          "number": "7",
+          "caption": "Edge detection of the sampling clock.",
+          "page": 4
+        },
+        {
+          "number": "8",
+          "caption": "Block diagram during sampling edge correction.",
+          "page": 4
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 5,
+      "text_chars": 3944,
+      "raster_image_count": 4,
+      "figure_captions": [
+        {
+          "number": "9",
+          "caption": "Aligning clock buffer.",
+          "page": 5
+        },
+        {
+          "number": "10",
+          "caption": "Successful probability of the aligning buffers meeting the timing skewspeci\ufb01cation.",
+          "page": 5
+        },
+        {
+          "number": "11",
+          "caption": "Timing skew calibration for the sampling edge of each sub-ADC.",
+          "page": 5
+        },
+        {
+          "number": "12",
+          "caption": "Architecture of the 6 b time-interleaved ADC.",
+          "page": 5
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 6,
+      "text_chars": 3914,
+      "raster_image_count": 2,
+      "figure_captions": [
+        {
+          "number": "13",
+          "caption": "Structure of the sub-ADC.",
+          "page": 6
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 7,
+      "text_chars": 4769,
+      "raster_image_count": 3,
+      "figure_captions": [
+        {
+          "number": "16",
+          "caption": "Comparator schematic. (a) Gain-enhanced preampli\ufb01er. (b) Regener-ataive latch.",
+          "page": 7
+        },
+        {
+          "number": "17",
+          "caption": "Block diagram of the DLL.",
+          "page": 7
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 8,
+      "text_chars": 4037,
+      "raster_image_count": 3,
+      "figure_captions": [
+        {
+          "number": "18",
+          "caption": "Schematic of the calibration DAC.",
+          "page": 8
+        },
+        {
+          "number": "19",
+          "caption": "Algorithm \ufb02ow of the overall background calibration.",
+          "page": 8
+        },
+        {
+          "number": "20",
+          "caption": "Chip micrograph of the time-interleaved ADC.",
+          "page": 8
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 9,
+      "text_chars": 2884,
+      "raster_image_count": 5,
+      "figure_captions": [
+        {
+          "number": "21",
+          "caption": "Measured single-channel DNL before and after calibration.",
+          "page": 9
+        },
+        {
+          "number": "22",
+          "caption": "Measured output spectrum of8.18 GHz before and aftertiming-skew calibration.",
+          "page": 9
+        },
+        {
+          "number": "23",
+          "caption": "Measured dynamic performance versus input frequency at 20 GS/s.",
+          "page": 9
+        },
+        {
+          "number": "24",
+          "caption": "The performance at high input frequencies degrades due to",
+          "page": 9
+        },
+        {
+          "number": "25",
+          "caption": "Performance comparison with state-of-the-art works.",
+          "page": 9
+        }
+      ],
+      "table_captions": [],
+      "reference_lines": 0
+    },
+    {
+      "page": 10,
+      "text_chars": 4731,
+      "raster_image_count": 1,
+      "figure_captions": [],
+      "table_captions": [
+        {
+          "number": "I",
+          "caption": "PERFORMANCE SUMMARY AND COMPARISON",
+          "page": 10
+        }
+      ],
+      "reference_lines": 0
+    },
+    {
+      "page": 11,
+      "text_chars": 6089,
+      "raster_image_count": 2,
+      "figure_captions": [],
+      "table_captions": [],
+      "reference_lines": 0
+    }
+  ]
+}

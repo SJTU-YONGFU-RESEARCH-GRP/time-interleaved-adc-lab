@@ -1,0 +1,1354 @@
+[
+  {
+    "figure_number": "2",
+    "caption": "Dynamic offset calibration.",
+    "page": 2,
+    "file": "figure_02.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column raster without IEEE running header",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "right",
+      "width_page_ratio": 0.221,
+      "width_column_ratio": 0.443,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.442,
+      "width_reference_ratio": 0.885,
+      "spans_midline": false,
+      "bbox": [
+        313.9800109863281,
+        67.13798522949219,
+        543.9600219726562,
+        198.11798095703125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_02_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          205.30137634277344
+        ],
+        "width_px": 726,
+        "height_px": 508
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_02_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          310.9800109863281,
+          64.13798522949219,
+          546.9600219726562,
+          201.11798095703125
+        ],
+        "width_px": 709,
+        "height_px": 412
+      }
+    ]
+  },
+  {
+    "figure_number": "1",
+    "caption": "Time-interleaved ADC architecture.",
+    "page": 2,
+    "file": "figure_01.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column raster without page number header",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.275,
+      "width_column_ratio": 0.549,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.381,
+      "width_reference_ratio": 0.762,
+      "spans_midline": false,
+      "bbox": [
+        66.0,
+        64.13798522949219,
+        264.0,
+        252.11798095703125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_01_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          258.1613464355469
+        ],
+        "width_px": 726,
+        "height_px": 667
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_01_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          63.0,
+          61.13798522949219,
+          267.0,
+          255.11798095703125
+        ],
+        "width_px": 612,
+        "height_px": 583
+      }
+    ]
+  },
+  {
+    "figure_number": "4",
+    "caption": "(a)1/4 LSB as calibration checking window. (b) Applied to eachlevel.",
+    "page": 3,
+    "file": "figure_04.png",
+    "selected_candidate": "d_full_width_raster",
+    "selection_note": "selected raster; will overwrite canonical figure_04.png with clean right-column crop",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.981,
+      "width_reference_ratio": 0.981,
+      "spans_midline": true,
+      "bbox": [
+        43.02000045776367,
+        63.11798095703125,
+        553.02001953125,
+        189.11798095703125
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_04_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          556.0,
+          192.3413543701172
+        ],
+        "width_px": 1560,
+        "height_px": 470
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_04_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          40.02000045776367,
+          60.11798095703125,
+          556.02001953125,
+          192.11798095703125
+        ],
+        "width_px": 1549,
+        "height_px": 397
+      }
+    ]
+  },
+  {
+    "figure_number": "5",
+    "caption": "Timing diagram of the calibration algorithm.",
+    "page": 3,
+    "file": "figure_05.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column timing diagram",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.329,
+      "width_column_ratio": 0.657,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        304.9800109863281,
+        230.0980224609375,
+        550.97998046875,
+        336.1180114746094
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_05_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          222.10910034179688,
+          556.0,
+          339.70135498046875
+        ],
+        "width_px": 726,
+        "height_px": 354
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_05_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          301.9800109863281,
+          227.0980224609375,
+          553.97998046875,
+          339.1180114746094
+        ],
+        "width_px": 757,
+        "height_px": 337
+      }
+    ]
+  },
+  {
+    "figure_number": "7",
+    "caption": "Edge detection of the sampling clock.",
+    "page": 4,
+    "file": "figure_07.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column raster without IEEE running header",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.286,
+      "width_column_ratio": 0.572,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.273,
+      "width_reference_ratio": 0.546,
+      "spans_midline": false,
+      "bbox": [
+        358.0199890136719,
+        64.13800048828125,
+        500.03997802734375,
+        187.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_07_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          192.28135681152344
+        ],
+        "width_px": 726,
+        "height_px": 469
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_07_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          355.0199890136719,
+          61.13800048828125,
+          503.03997802734375,
+          190.13800048828125
+        ],
+        "width_px": 445,
+        "height_px": 388
+      }
+    ]
+  },
+  {
+    "figure_number": "8",
+    "caption": "Block diagram during sampling edge correction.",
+    "page": 4,
+    "file": "figure_08.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column block diagram",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.351,
+      "width_column_ratio": 0.702,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        306.0,
+        223.1379852294922,
+        552.0,
+        383.0979919433594
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_08_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          213.04879760742188,
+          556.0,
+          387.8813781738281
+        ],
+        "width_px": 726,
+        "height_px": 525
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_08_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          303.0,
+          220.1379852294922,
+          555.0,
+          386.0979919433594
+        ],
+        "width_px": 756,
+        "height_px": 499
+      }
+    ]
+  },
+  {
+    "figure_number": "9",
+    "caption": "Aligning clock buffer.",
+    "page": 5,
+    "file": "figure_09.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column raster without running header",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "left",
+      "width_page_ratio": 0.19,
+      "width_column_ratio": 0.38,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.325,
+      "width_reference_ratio": 0.65,
+      "spans_midline": false,
+      "bbox": [
+        79.0199966430664,
+        63.118019104003906,
+        247.98001098632812,
+        149.0980224609375
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_09_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          155.1414031982422
+        ],
+        "width_px": 726,
+        "height_px": 358
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_09_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          76.0199966430664,
+          60.118019104003906,
+          250.98001098632812,
+          152.0980224609375
+        ],
+        "width_px": 525,
+        "height_px": 277
+      }
+    ]
+  },
+  {
+    "figure_number": "12",
+    "caption": "Architecture of the 6 b time-interleaved ADC.",
+    "page": 5,
+    "file": "figure_12.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean full architecture diagram",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.345,
+      "width_column_ratio": 0.69,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        304.9800109863281,
+        64.13800048828125,
+        550.97998046875,
+        232.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_12_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          238.0012664794922
+        ],
+        "width_px": 726,
+        "height_px": 607
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_12_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          301.9800109863281,
+          61.13800048828125,
+          553.97998046875,
+          235.13800048828125
+        ],
+        "width_px": 757,
+        "height_px": 523
+      }
+    ]
+  },
+  {
+    "figure_number": "10",
+    "caption": "Successful probability of the aligning buffers meeting the timing skewspeci\ufb01cation.",
+    "page": 5,
+    "file": "figure_10.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "clean single-column plot with axis labels",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.321,
+      "width_reference_ratio": 0.642,
+      "spans_midline": false,
+      "bbox": [
+        80.04000091552734,
+        187.13800048828125,
+        246.95999145507812,
+        311.0979919433594
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_10_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          175.90884399414062,
+          278.0,
+          316.60137939453125
+        ],
+        "width_px": 726,
+        "height_px": 423
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_10_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          77.04000091552734,
+          184.13800048828125,
+          249.95999145507812,
+          314.0979919433594
+        ],
+        "width_px": 519,
+        "height_px": 391
+      }
+    ]
+  },
+  {
+    "figure_number": "11",
+    "caption": "Timing skew calibration for the sampling edge of each sub-ADC.",
+    "page": 5,
+    "file": "figure_11.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column timing diagram",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.462,
+      "width_column_ratio": 0.923,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        40.97999954223633,
+        357.11798095703125,
+        286.9800109863281,
+        443.0979919433594
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_11_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          346.3691101074219,
+          278.0,
+          448.7813720703125
+        ],
+        "width_px": 726,
+        "height_px": 308
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_11_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          37.97999954223633,
+          354.11798095703125,
+          289.9800109863281,
+          446.0979919433594
+        ],
+        "width_px": 757,
+        "height_px": 277
+      }
+    ]
+  },
+  {
+    "figure_number": "13",
+    "caption": "Structure of the sub-ADC.",
+    "page": 6,
+    "file": "figure_13.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column sub-ADC diagram",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "left",
+      "width_page_ratio": 0.223,
+      "width_column_ratio": 0.447,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        42.0,
+        64.13800048828125,
+        288.0,
+        286.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_13_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          291.22137451171875
+        ],
+        "width_px": 726,
+        "height_px": 766
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_13_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          39.0,
+          61.13800048828125,
+          291.0,
+          289.13800048828125
+        ],
+        "width_px": 756,
+        "height_px": 685
+      }
+    ]
+  },
+  {
+    "figure_number": "17",
+    "caption": "Block diagram of the DLL.",
+    "page": 7,
+    "file": "figure_17.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column DLL block diagram",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "right",
+      "width_page_ratio": 0.229,
+      "width_column_ratio": 0.459,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        304.9800109863281,
+        64.13800048828125,
+        550.97998046875,
+        169.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_17_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          173.20140075683594
+        ],
+        "width_px": 726,
+        "height_px": 412
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_17_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          301.9800109863281,
+          61.13800048828125,
+          553.97998046875,
+          172.13800048828125
+        ],
+        "width_px": 757,
+        "height_px": 334
+      }
+    ]
+  },
+  {
+    "figure_number": "16",
+    "caption": "Comparator schematic. (a) Gain-enhanced preampli\ufb01er. (b) Regener-ataive latch.",
+    "page": 7,
+    "file": "figure_16.png",
+    "selected_candidate": "d_full_width_raster",
+    "selection_note": "clean comparator schematic without right-column text bleed",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.977,
+      "width_reference_ratio": 0.977,
+      "spans_midline": true,
+      "bbox": [
+        43.02000045776367,
+        63.11798095703125,
+        550.97998046875,
+        356.0979919433594
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_16_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          193.96884155273438,
+          556.0,
+          381.1016845703125
+        ],
+        "width_px": 1560,
+        "height_px": 563
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_16_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          40.02000045776367,
+          217.1379852294922,
+          292.0199890136719,
+          359.0979919433594
+        ],
+        "width_px": 757,
+        "height_px": 427
+      }
+    ]
+  },
+  {
+    "figure_number": "18",
+    "caption": "Schematic of the calibration DAC.",
+    "page": 8,
+    "file": "figure_18.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean single-column calibration DAC schematic",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.274,
+      "width_column_ratio": 0.549,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        42.0,
+        64.13800048828125,
+        288.0,
+        190.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_18_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          196.30137634277344
+        ],
+        "width_px": 726,
+        "height_px": 481
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_18_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          39.0,
+          61.13800048828125,
+          291.0,
+          193.13800048828125
+        ],
+        "width_px": 756,
+        "height_px": 397
+      }
+    ]
+  },
+  {
+    "figure_number": "19",
+    "caption": "Algorithm \ufb02ow of the overall background calibration.",
+    "page": 8,
+    "file": "figure_19.png",
+    "selected_candidate": "b_full_width_vector",
+    "selection_note": "selected vector; will overwrite canonical figure_19.png with clean right-column crop",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.391,
+      "width_column_ratio": 0.783,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.94,
+      "width_reference_ratio": 0.94,
+      "spans_midline": true,
+      "bbox": [
+        42.0,
+        64.13800048828125,
+        531.0,
+        233.0980224609375
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_19_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          217.06881713867188,
+          556.0,
+          239.6212615966797
+        ],
+        "width_px": 1560,
+        "height_px": 68
+      },
+      {
+        "id": "z_page_inset",
+        "file": "candidates/figure_19_z_page_inset.png",
+        "method": "page_inset_fallback",
+        "clip_pt": [
+          24.0,
+          40.0,
+          568.0,
+          729.0
+        ],
+        "width_px": 1632,
+        "height_px": 2067
+      }
+    ]
+  },
+  {
+    "figure_number": "20",
+    "caption": "Chip micrograph of the time-interleaved ADC.",
+    "page": 8,
+    "file": "figure_20.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "clean chip micrograph with 2 mm scale bars",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.349,
+      "width_column_ratio": 0.699,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.375,
+      "width_reference_ratio": 0.75,
+      "spans_midline": false,
+      "bbox": [
+        332.0400085449219,
+        281.15802001953125,
+        526.97998046875,
+        463.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_20_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          260.3887023925781,
+          556.0,
+          469.2413635253906
+        ],
+        "width_px": 726,
+        "height_px": 627
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_20_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          329.0400085449219,
+          278.15802001953125,
+          529.97998046875,
+          466.13800048828125
+        ],
+        "width_px": 603,
+        "height_px": 565
+      }
+    ]
+  },
+  {
+    "figure_number": "23",
+    "caption": "Measured dynamic performance versus input frequency at 20 GS/s.",
+    "page": 9,
+    "file": "figure_23.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean SNDR vs fin plot without running header",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.474,
+      "width_column_ratio": 0.948,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.321,
+      "width_reference_ratio": 0.642,
+      "spans_midline": false,
+      "bbox": [
+        344.0400085449219,
+        64.13802337646484,
+        510.96002197265625,
+        188.0980224609375
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_23_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          194.2613983154297
+        ],
+        "width_px": 726,
+        "height_px": 475
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_23_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          341.0400085449219,
+          61.138023376464844,
+          513.9600219726562,
+          191.0980224609375
+        ],
+        "width_px": 519,
+        "height_px": 391
+      }
+    ]
+  },
+  {
+    "figure_number": "21",
+    "caption": "Measured single-channel DNL before and after calibration.",
+    "page": 9,
+    "file": "figure_21.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "clean DNL/INL plot without running header",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.424,
+      "width_column_ratio": 0.849,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.362,
+      "width_reference_ratio": 0.723,
+      "spans_midline": false,
+      "bbox": [
+        70.0199966430664,
+        64.13798522949219,
+        258.0,
+        201.11798095703125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_21_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          206.92137145996094
+        ],
+        "width_px": 726,
+        "height_px": 513
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_21_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          67.0199966430664,
+          61.13798522949219,
+          261.0,
+          204.11798095703125
+        ],
+        "width_px": 582,
+        "height_px": 430
+      }
+    ]
+  },
+  {
+    "figure_number": "22",
+    "caption": "Measured output spectrum of8.18 GHz before and aftertiming-skew calibration.",
+    "page": 9,
+    "file": "figure_22.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "clean 8.18 GHz spectrum plot",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.383,
+      "width_reference_ratio": 0.765,
+      "spans_midline": false,
+      "bbox": [
+        64.0199966430664,
+        241.13800048828125,
+        262.9800109863281,
+        388.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_22_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          227.68881225585938,
+          278.0,
+          393.8213806152344
+        ],
+        "width_px": 726,
+        "height_px": 499
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_22_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          61.019996643066406,
+          238.13800048828125,
+          265.9800109863281,
+          391.13800048828125
+        ],
+        "width_px": 615,
+        "height_px": 460
+      }
+    ]
+  },
+  {
+    "figure_number": "24",
+    "caption": "The performance at high input frequencies degrades due to",
+    "page": 9,
+    "file": "figure_24.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "selected column vector; will overwrite canonical figure_24.png with clean crop",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "left",
+      "width_page_ratio": 0.242,
+      "width_column_ratio": 0.485,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": null,
+    "figure_span": {
+      "span": "ambiguous",
+      "column": null,
+      "source": "heuristic",
+      "caption_layout": "ambiguous",
+      "content_layout": "ambiguous"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_24_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          423.589111328125,
+          278.0,
+          457.45721435546875
+        ],
+        "width_px": 726,
+        "height_px": 103
+      },
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_24_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          423.589111328125,
+          556.0,
+          457.45721435546875
+        ],
+        "width_px": 1560,
+        "height_px": 103
+      }
+    ]
+  },
+  {
+    "figure_number": "25",
+    "caption": "Performance comparison with state-of-the-art works.",
+    "page": 9,
+    "file": "figure_25.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "selected raster; will overwrite canonical figure_25.png with clean crop",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.386,
+      "width_column_ratio": 0.772,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.496,
+      "width_reference_ratio": 0.992,
+      "spans_midline": false,
+      "bbox": [
+        302.0400085449219,
+        228.11801147460938,
+        559.97998046875,
+        559.1380004882812
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_25_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          215.02883911132812,
+          556.0,
+          565.2412719726562
+        ],
+        "width_px": 726,
+        "height_px": 1051
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_25_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          299.0400085449219,
+          225.11801147460938,
+          562.97998046875,
+          562.1380004882812
+        ],
+        "width_px": 792,
+        "height_px": 1012
+      }
+    ]
+  }
+]

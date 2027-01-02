@@ -1,0 +1,7 @@
+parameter,paper_jssc2014
+process,32-nm SOI CMOS (<0.25 mm2)
+architecture,8-Ch 20-GS/s 6-b TI-ADC + Embedded TDC Skew Cal + 6-of-12 Offset Cal
+sndr_low_nyq_db,34.8 dB low-f / 30.7 dB Nyquist (31.7 dB @ 8.18 GHz)
+sfdr_8p18ghz_db,21.5 -> 39.4 dB (+17.9 dB cal lift)
+residual_skew_ps,< 0.15 ps rms (100-fs fine delay step)
+power_mw,69.5 mW (123.9 fJ/step Nyquist)
