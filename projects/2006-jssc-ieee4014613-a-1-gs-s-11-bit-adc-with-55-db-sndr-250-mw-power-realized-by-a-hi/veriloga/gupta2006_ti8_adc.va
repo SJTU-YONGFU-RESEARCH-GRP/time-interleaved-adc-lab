@@ -1,0 +1,38 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+// Gupta, Inerfield & Wang (JSSC Dec. 2006, ieee4014613) 1-GS/s 11-b 8-Ch Scalable TI-ADC
+module gupta2006_ti8_adc(vin, clk, vout_uncal, vout_cal);
+  input vin, clk;
+  output vout_uncal, vout_cal;
+  electrical vin, clk, vout_uncal, vout_cal;
+
+  integer ch, q;
+  real v, off_c, gain_c, yu, yc;
+
+  analog begin
+    @(initial_step) begin
+      ch = 0; yu = 0.0; yc = 0.0;
+    end
+    @(cross(V(clk) - 0.9, +1)) begin
+      v = V(vin);
+      // 8-channel raw offset & gain mismatch table (uncalibrated vs calibrated!)
+      if (ch == 0) begin off_c =  0.0045; gain_c = 1.0085; end
+      else if (ch == 1) begin off_c = -0.0038; gain_c = 0.9920; end
+      else if (ch == 2) begin off_c =  0.0052; gain_c = 1.0065; end
+      else if (ch == 3) begin off_c = -0.0041; gain_c = 0.9935; end
+      else if (ch == 4) begin off_c =  0.0035; gain_c = 1.0070; end
+      else if (ch == 5) begin off_c = -0.0050; gain_c = 0.9915; end
+      else if (ch == 6) begin off_c =  0.0029; gain_c = 1.0050; end
+      else              begin off_c = -0.0032; gain_c = 0.9960; end
+      // Uncalibrated vs Offset+Gain calibrated 11-bit output (with mild switch HD3)
+      q = floor(((gain_c * (v - 0.0014 * v * v * v) + off_c) + 0.5) * 2047.0 + 0.5);
+      if (q < 0) q = 0; if (q > 2047) q = 2047;
+      yu = (q / 2047.0) - 0.5;
+      yc = (yu - off_c) / gain_c;
+      ch = (ch + 1) % 8;
+    end
+    V(vout_uncal) <+ transition(yu, 0.0, 50p, 50p);
+    V(vout_cal)   <+ transition(yc, 0.0, 50p, 50p);
+  end
+endmodule

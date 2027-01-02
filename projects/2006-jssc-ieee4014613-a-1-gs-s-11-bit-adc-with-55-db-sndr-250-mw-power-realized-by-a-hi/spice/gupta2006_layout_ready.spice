@@ -1,0 +1,9 @@
+* Gupta, Inerfield & Wang (JSSC Dec. 2006, ieee4014613) Layout-Ready Sky130 01v8 TI S/H Macro
+.subckt gupta2006_dummy_cell avdd avss
+Xdum avss avss avss avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.15u
+.ends gupta2006_dummy_cell
+
+.subckt gupta2006_layout_ready vin vch0 vch1 vch2 vch3 clk_fs ps0 ps1 ps2 ps3 avdd avss dvdd dvss
+Xcore vin vch0 vch1 vch2 vch3 clk_fs ps0 ps1 ps2 ps3 avdd avss gupta2006_ti_sh_top
+Xdum  avdd avss gupta2006_dummy_cell
+.ends gupta2006_layout_ready

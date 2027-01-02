@@ -1,0 +1,11 @@
+parameter,paper_jssc2006
+process,130-nm digital CMOS (1.2V/2.5V)
+architecture,Single Fs Switch + 4x Double-Sampled (8-ch) 3.5b+3.5b+5b TI-ADC
+resolution_bits,11
+sample_rate_gsps,1.0
+peak_snr_db,58.6
+peak_sndr_db,55.0
+sfdr_5mhz_db,58.5
+im3_470mhz_db,53.0
+erbw_mhz,500.0
+power_mw,250.0 (0.5 pJ/step)

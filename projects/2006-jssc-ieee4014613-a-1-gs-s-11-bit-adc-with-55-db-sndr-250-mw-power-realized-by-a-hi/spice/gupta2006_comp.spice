@@ -1,0 +1,22 @@
+* Gupta, Inerfield & Wang (JSSC Dec. 2006, ieee4014613) Sky130 01v8 3.5-b Sub-ADC Dynamic Comparator
+.subckt gupta2006_comp clk vip vin outp outn avdd avss
+* Double-tail high-speed dynamic comparator for 125-MHz (250-MS/s double-sampled) 3.5-b/stage pipelined sub-ADC
+* Stage 1: clocked tail + diff pair discharging precharged d1/d2 from VDD
+Xt1  nt1 clk avss avss sky130_fd_pr__nfet_01v8 w=8.0u l=0.15u
+Xin1 d1  vip nt1  avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.15u
+Xin2 d2  vin nt1  avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.15u
+Xp1  d1  clk avdd avdd sky130_fd_pr__pfet_01v8 w=4.0u l=0.15u
+Xp2  d2  clk avdd avdd sky130_fd_pr__pfet_01v8 w=4.0u l=0.15u
+* Stage 2: pMOS-driven regenerative latch gated by falling d1/d2 with nMOS reset to VSS!
+Xsp1 outp d1   avdd avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.15u
+Xsp2 outn d2   avdd avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.15u
+Xlp1 outp outn avdd avdd sky130_fd_pr__pfet_01v8 w=3.0u l=0.15u
+Xlp2 outn outp avdd avdd sky130_fd_pr__pfet_01v8 w=3.0u l=0.15u
+Xln1 outp outn avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+Xln2 outn outp avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+* Active-low reset (clkb = ~clk) pulls outp/outn to VSS during reset!
+Xinv_p clkb clk avdd avdd sky130_fd_pr__pfet_01v8 w=3.0u l=0.15u
+Xinv_n clkb clk avss avss sky130_fd_pr__nfet_01v8 w=1.5u l=0.15u
+Xrn1 outp clkb avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+Xrn2 outn clkb avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+.ends gupta2006_comp

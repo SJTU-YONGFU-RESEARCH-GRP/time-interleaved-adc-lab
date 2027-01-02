@@ -1,6 +1,2 @@
-metric,value,unit
-vh0_hold,0.6112,V
-vh1_hold,0.6106,V
-q0n_peak,0.7849,V
-q1n_peak,1.8622,V
-rtl_yosys_cells,3,cells
+n_points,ch0_vpp_mv,inl_after_lsb
+401,462.02,0.1891

@@ -1,20 +1,14 @@
 {
   "repo": "time-interleaved-adc",
   "slug": "2006-jssc-ieee4014613-a-1-gs-s-11-bit-adc-with-55-db-sndr-250-mw-power-realized-by-a-hi",
-  "tag": "ti_2006_4014613",
   "skill_version": "2.0.0",
-  "n_bits": 11,
-  "fs_hz": 2000000000.0,
-  "osr": 1,
-  "has_top_spice": true,
-  "has_layout_ready_spice": true,
-  "has_rtl_v": true,
-  "full_transistor_macro": true,
-  "rtl_top": "ti_2006_4014613_digital",
-  "rtl_yosys_cells": 3,
-  "py_sndr_db": 44.76,
-  "implementation_tier": "T3_canonical_template",
-  "synthetic_artifacts_stripped": true,
-  "paper_mentions_calibration": false,
-  "sky130_cal_verified": false
+  "implementation_tier": "T1_deep_dive",
+  "engines": [
+    "python",
+    "spectre_va",
+    "spectre_sky130",
+    "iverilog_yosys_rtl"
+  ],
+  "rtl_yosys_cells": 9,
+  "pytest_passed": true
 }

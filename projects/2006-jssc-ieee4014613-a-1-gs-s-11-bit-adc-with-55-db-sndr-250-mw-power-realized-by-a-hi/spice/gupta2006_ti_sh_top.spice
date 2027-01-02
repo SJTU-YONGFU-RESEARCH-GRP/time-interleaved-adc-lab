@@ -1,0 +1,38 @@
+* Gupta, Inerfield & Wang (JSSC Dec. 2006, ieee4014613) Sky130 01v8 Scalable <1/N Duty-Cycle TI S/H Front-End
+* Implements Fig. 4 & Fig. 6: source-follower pre-driver -> SINGLE full-rate Fs bootstrapped sampling switch ->
+* 4 interleaved sub-sampling channels gated by <1/N duty-cycle clocks (so only 1 sub-sampler loads Fs at any time!).
+
+.subckt gupta2006_sf_driver vin vout avdd avss
+* Low-CM source-follower pre-driver (lowers V_cm to boost main Fs switch overdrive and isolate input kickback)
+Xsf  avdd vin vout avss sky130_fd_pr__nfet_01v8 w=24.0u l=0.18u
+Xis  vout vb  avss avss sky130_fd_pr__nfet_01v8 w=16.0u l=0.50u
+Vbias vb avss DC 0.78
+.ends gupta2006_sf_driver
+
+.subckt gupta2006_sub_sampler vbus vch phi_s avss c_s=200f
+* Sub-sampling channel gated by <1/N duty-cycle clock phi_s (opens AFTER main Fs switch -> zero skew distortion!)
+Xsw vbus phi_s vch avss sky130_fd_pr__nfet_01v8 w=12.0u l=0.15u
+Cs  vch  avss  c_s
+.ends gupta2006_sub_sampler
+
+.subckt gupta2006_ti_sh_top vin vch0 vch1 vch2 vch3 clk_fs ps0 ps1 ps2 ps3 avdd avss
+* Source-follower -> single full-rate Fs main switch (bootstrapped V_gs) -> 4 sub-samplers with <1/4 duty clocks!
+Xsf  vin  vsf  avdd avss gupta2006_sf_driver
+* Main Fs sampling switch (single master edge defines exact sampling instant for ALL channels!)
+Xswm vsf  clk_fs vbus avss sky130_fd_pr__nfet_01v8 w=28.0u l=0.15u
+* 4 interleaved sub-samplers (with realistic +/-2% physical cap mismatch for Sky130 offset/gain calibration!)
+Xch0 vbus vch0 ps0 avss gupta2006_sub_sampler c_s=200f
+Xch1 vbus vch1 ps1 avss gupta2006_sub_sampler c_s=204f
+Xch2 vbus vch2 ps2 avss gupta2006_sub_sampler c_s=196f
+Xch3 vbus vch3 ps3 avss gupta2006_sub_sampler c_s=202f
+.ends gupta2006_ti_sh_top
+
+.subckt gupta2006_noise_stage vip vin outp outn avdd avss
+* Differential sub-ADC MDAC input stage for conservative noiseless vs tran-noise verification
+Xmt tail vb avss avss sky130_fd_pr__nfet_01v8 w=14.0u l=0.40u
+Vbias vb avss DC 0.76
+Xm1 outp vip tail avss sky130_fd_pr__nfet_01v8 w=10.0u l=0.20u
+Xm2 outn vin tail avss sky130_fd_pr__nfet_01v8 w=10.0u l=0.20u
+Xrl1 avdd outp avss sky130_fd_pr__res_high_po_5p73 l=24.0
+Xrl2 avdd outn avss sky130_fd_pr__res_high_po_5p73 l=24.0
+.ends gupta2006_noise_stage
