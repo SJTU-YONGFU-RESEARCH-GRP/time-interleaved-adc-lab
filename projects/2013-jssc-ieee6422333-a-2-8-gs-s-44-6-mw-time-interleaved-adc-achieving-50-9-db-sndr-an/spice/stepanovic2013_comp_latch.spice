@@ -1,0 +1,14 @@
+* Stepanovic & Nikolic (JSSC 2013, ieee6422333) Fig. 10 Sense-Amplifier Comparator (Sky130 01v8)
+.subckt stepanovic2013_comp_latch clk vip vin outp outn avdd avss
+Xmtail tail clk avss avss sky130_fd_pr__nfet_01v8 w=5.0u l=0.15u
+Xminp d1 vip tail avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+Xminn d2 vin tail avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+Xmn1 outp outn d1 avss sky130_fd_pr__nfet_01v8 w=2.4u l=0.15u
+Xmn2 outn outp d2 avss sky130_fd_pr__nfet_01v8 w=2.4u l=0.15u
+Xmp1 outp outn avdd avdd sky130_fd_pr__pfet_01v8 w=3.8u l=0.15u
+Xmp2 outn outp avdd avdd sky130_fd_pr__pfet_01v8 w=3.8u l=0.15u
+Xmr1 d1 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.0u l=0.15u
+Xmr2 d2 clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.0u l=0.15u
+Xmr3 outp clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.0u l=0.15u
+Xmr4 outn clk avdd avdd sky130_fd_pr__pfet_01v8 w=2.0u l=0.15u
+.ends stepanovic2013_comp_latch

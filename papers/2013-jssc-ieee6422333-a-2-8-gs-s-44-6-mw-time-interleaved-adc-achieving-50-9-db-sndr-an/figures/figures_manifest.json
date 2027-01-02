@@ -1,0 +1,1458 @@
+[
+  {
+    "figure_number": "1",
+    "caption": "By interleaving",
+    "page": 1,
+    "file": "figure_01.png",
+    "selected_candidate": "z_page_inset",
+    "selection_note": "manual_fitz_3x_crop_verified",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": null,
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "caption",
+      "caption_layout": "single_column",
+      "content_layout": "ambiguous"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_01_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          705.4967651367188
+        ],
+        "width_px": 726,
+        "height_px": 2009
+      },
+      {
+        "id": "z_page_inset",
+        "file": "candidates/figure_01_z_page_inset.png",
+        "method": "page_inset_fallback",
+        "clip_pt": [
+          24.0,
+          40.0,
+          568.0,
+          729.0
+        ],
+        "width_px": 1632,
+        "height_px": 2067
+      }
+    ]
+  },
+  {
+    "figure_number": "3",
+    "caption": "Simpli\ufb01ed schematic of the analog part of a SAR ADC channel.",
+    "page": 3,
+    "file": "figure_03.png",
+    "selected_candidate": "b_full_width_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.447,
+      "width_column_ratio": 0.893,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.706,
+      "width_reference_ratio": 0.706,
+      "spans_midline": true,
+      "bbox": [
+        82.9800033569336,
+        64.13800048828125,
+        450.0,
+        408.1180114746094
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_03_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          556.0,
+          412.4213562011719
+        ],
+        "width_px": 1560,
+        "height_px": 1130
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_03_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          79.9800033569336,
+          61.13800048828125,
+          453.0,
+          411.1180114746094
+        ],
+        "width_px": 1120,
+        "height_px": 1051
+      }
+    ]
+  },
+  {
+    "figure_number": "4",
+    "caption": "Digital part of a SAR ADC channel.",
+    "page": 3,
+    "file": "figure_04.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.278,
+      "width_column_ratio": 0.555,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.248,
+      "width_reference_ratio": 0.496,
+      "spans_midline": false,
+      "bbox": [
+        99.0,
+        442.13800048828125,
+        228.0,
+        579.1179809570312
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_04_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          433.1888122558594,
+          278.0,
+          583.84130859375
+        ],
+        "width_px": 726,
+        "height_px": 453
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_04_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          96.0,
+          439.13800048828125,
+          231.0,
+          582.1179809570312
+        ],
+        "width_px": 405,
+        "height_px": 430
+      }
+    ]
+  },
+  {
+    "figure_number": "6",
+    "caption": "Transfer characteristic of direct and reverse switching in a 6-bitradix-1.8 SAR ADC.",
+    "page": 4,
+    "file": "figure_06.png",
+    "selected_candidate": "b_full_width_vector",
+    "selection_note": "manual_fitz_3x_crop_verified",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.97,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.731,
+      "width_reference_ratio": 0.731,
+      "spans_midline": true,
+      "bbox": [
+        151.02000427246094,
+        64.13800048828125,
+        531.0,
+        570.1179809570312
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_06_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          556.0,
+          574.3013305664062
+        ],
+        "width_px": 1560,
+        "height_px": 1615
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_06_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          148.02000427246094,
+          61.13800048828125,
+          534.0,
+          573.1179809570312
+        ],
+        "width_px": 1158,
+        "height_px": 1537
+      }
+    ]
+  },
+  {
+    "figure_number": "7",
+    "caption": "Graphical illustration of the sampling error due to a timing mismatch,",
+    "page": 5,
+    "file": "figure_07.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.25,
+      "width_reference_ratio": 0.5,
+      "spans_midline": false,
+      "bbox": [
+        363.0,
+        64.13800048828125,
+        493.02001953125,
+        154.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_07_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          158.3812713623047
+        ],
+        "width_px": 726,
+        "height_px": 368
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_07_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          360.0,
+          61.13800048828125,
+          496.02001953125,
+          157.13800048828125
+        ],
+        "width_px": 409,
+        "height_px": 289
+      }
+    ]
+  },
+  {
+    "figure_number": "8",
+    "caption": "Derivative estimation (a) concept (b) implementation block diagram.",
+    "page": 5,
+    "file": "figure_08.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.475,
+      "width_column_ratio": 0.951,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.323,
+      "width_reference_ratio": 0.646,
+      "spans_midline": false,
+      "bbox": [
+        344.0400085449219,
+        197.15802001953125,
+        511.9800109863281,
+        285.1180114746094
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_08_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          179.14871215820312,
+          556.0,
+          289.661376953125
+        ],
+        "width_px": 726,
+        "height_px": 332
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_08_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          341.0400085449219,
+          194.15802001953125,
+          514.97998046875,
+          288.1180114746094
+        ],
+        "width_px": 522,
+        "height_px": 283
+      }
+    ]
+  },
+  {
+    "figure_number": "9",
+    "caption": "Block diagram of a practical implementation of timing calibration.",
+    "page": 6,
+    "file": "figure_09.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.461,
+      "width_column_ratio": 0.923,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.306,
+      "width_reference_ratio": 0.612,
+      "spans_midline": false,
+      "bbox": [
+        85.9800033569336,
+        63.11800003051758,
+        244.98001098632812,
+        106.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_09_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          111.28135681152344
+        ],
+        "width_px": 726,
+        "height_px": 226
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_09_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          82.9800033569336,
+          60.11800003051758,
+          247.98001098632812,
+          109.13800048828125
+        ],
+        "width_px": 496,
+        "height_px": 148
+      }
+    ]
+  },
+  {
+    "figure_number": "10",
+    "caption": "Comparator schematic.",
+    "page": 6,
+    "file": "figure_10.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "right",
+      "width_page_ratio": 0.203,
+      "width_column_ratio": 0.406,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        306.0,
+        64.13798522949219,
+        552.0,
+        240.11798095703125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_10_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          246.16136169433594
+        ],
+        "width_px": 726,
+        "height_px": 631
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_10_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          303.0,
+          61.13798522949219,
+          555.0,
+          243.11798095703125
+        ],
+        "width_px": 756,
+        "height_px": 547
+      }
+    ]
+  },
+  {
+    "figure_number": "11",
+    "caption": "Layout illustration of a differential capacitive DAC.",
+    "page": 6,
+    "file": "figure_11.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.38,
+      "width_column_ratio": 0.759,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.485,
+      "width_reference_ratio": 0.969,
+      "spans_midline": false,
+      "bbox": [
+        303.0,
+        278.1579895019531,
+        555.0,
+        389.0979919433594
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_11_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          266.9288024902344,
+          556.0,
+          395.141357421875
+        ],
+        "width_px": 726,
+        "height_px": 386
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_11_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          300.0,
+          275.1579895019531,
+          558.0,
+          392.0979919433594
+        ],
+        "width_px": 774,
+        "height_px": 352
+      }
+    ]
+  },
+  {
+    "figure_number": "12",
+    "caption": "Schematic of the top-plate bootstrapped switch.",
+    "page": 7,
+    "file": "figure_12.png",
+    "selected_candidate": "b_full_width_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.356,
+      "width_column_ratio": 0.711,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.669,
+      "width_reference_ratio": 0.669,
+      "spans_midline": true,
+      "bbox": [
+        121.0199966430664,
+        64.13800048828125,
+        469.0199890136719,
+        295.13800048828125
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_12_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          556.0,
+          300.7611999511719
+        ],
+        "width_px": 1560,
+        "height_px": 795
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_12_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          36.0,
+          62.13800048828125,
+          556.0,
+          297.13800048828125
+        ],
+        "width_px": 1560,
+        "height_px": 706
+      }
+    ]
+  },
+  {
+    "figure_number": "13",
+    "caption": "Clock signals with timing diagrams.",
+    "page": 8,
+    "file": "figure_13.png",
+    "selected_candidate": "b_full_width_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.285,
+      "width_column_ratio": 0.57,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.956,
+      "width_reference_ratio": 0.956,
+      "spans_midline": true,
+      "bbox": [
+        52.97999954223633,
+        63.118011474609375,
+        549.9600219726562,
+        397.13800048828125
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_13_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          556.0,
+          404.9813537597656
+        ],
+        "width_px": 1560,
+        "height_px": 1107
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_13_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          36.0,
+          61.118011474609375,
+          556.0,
+          399.13800048828125
+        ],
+        "width_px": 1560,
+        "height_px": 1015
+      }
+    ]
+  },
+  {
+    "figure_number": "14",
+    "caption": "Generation of bottom-plate sampling clocks.",
+    "page": 8,
+    "file": "figure_14.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.335,
+      "width_column_ratio": 0.671,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        40.97999954223633,
+        449.15802001953125,
+        286.9800109863281,
+        634.1380004882812
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_14_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          425.7488098144531,
+          278.0,
+          639.2813110351562
+        ],
+        "width_px": 726,
+        "height_px": 641
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_14_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          37.97999954223633,
+          446.15802001953125,
+          289.9800109863281,
+          637.1380004882812
+        ],
+        "width_px": 757,
+        "height_px": 574
+      }
+    ]
+  },
+  {
+    "figure_number": "16",
+    "caption": "Die photo.",
+    "page": 9,
+    "file": "figure_16.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "right",
+      "width_page_ratio": 0.125,
+      "width_column_ratio": 0.251,
+      "spans_midline": false,
+      "centered": true
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.421,
+      "width_reference_ratio": 0.842,
+      "spans_midline": false,
+      "bbox": [
+        318.0,
+        64.13798522949219,
+        537.0,
+        207.11798095703125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_16_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          211.6013641357422
+        ],
+        "width_px": 726,
+        "height_px": 527
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_16_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          315.0,
+          61.13798522949219,
+          540.0,
+          210.11798095703125
+        ],
+        "width_px": 675,
+        "height_px": 448
+      }
+    ]
+  },
+  {
+    "figure_number": "15",
+    "caption": "Implementation of clock tuning.",
+    "page": 9,
+    "file": "figure_15.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "ambiguous",
+      "column": "left",
+      "width_page_ratio": 0.259,
+      "width_column_ratio": 0.518,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.444,
+      "width_reference_ratio": 0.888,
+      "spans_midline": false,
+      "bbox": [
+        48.0,
+        64.13801574707031,
+        279.0,
+        275.0980224609375
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "ambiguous",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_15_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          280.5413818359375
+        ],
+        "width_px": 726,
+        "height_px": 734
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_15_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          45.0,
+          61.13801574707031,
+          282.0,
+          278.0980224609375
+        ],
+        "width_px": 711,
+        "height_px": 652
+      }
+    ]
+  },
+  {
+    "figure_number": "17",
+    "caption": "Spectrum before and after calibration for(before calibration,, after calibration,).",
+    "page": 9,
+    "file": "figure_17.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.484,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.473,
+      "width_reference_ratio": 0.946,
+      "spans_midline": false,
+      "bbox": [
+        304.9800109863281,
+        241.1380157470703,
+        550.97998046875,
+        426.1180114746094
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_17_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          232.36880493164062,
+          556.0,
+          431.20135498046875
+        ],
+        "width_px": 726,
+        "height_px": 597
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_17_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          301.9800109863281,
+          238.1380157470703,
+          553.97998046875,
+          429.1180114746094
+        ],
+        "width_px": 757,
+        "height_px": 574
+      }
+    ]
+  },
+  {
+    "figure_number": "18",
+    "caption": "Radix values on four different chips.",
+    "page": 10,
+    "file": "figure_18.png",
+    "selected_candidate": "b_full_width_vector",
+    "selection_note": "manual_fitz_3x_crop_verified",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.287,
+      "width_column_ratio": 0.573,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.987,
+      "width_reference_ratio": 0.987,
+      "spans_midline": true,
+      "bbox": [
+        42.0,
+        64.13800048828125,
+        555.0,
+        260.0980224609375
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_18_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          556.0,
+          263.8012390136719
+        ],
+        "width_px": 1560,
+        "height_px": 684
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_18_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          39.0,
+          61.13800048828125,
+          558.0,
+          263.0980224609375
+        ],
+        "width_px": 1557,
+        "height_px": 607
+      }
+    ]
+  },
+  {
+    "figure_number": "20",
+    "caption": "Timing mismatches on four different chips.",
+    "page": 10,
+    "file": "figure_20.png",
+    "selected_candidate": "z_page_inset",
+    "selection_note": "manual_fitz_3x_crop_verified",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.328,
+      "width_column_ratio": 0.655,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": null,
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "caption",
+      "caption_layout": "single_column",
+      "content_layout": "ambiguous"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_20_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          144.22134399414062,
+          556.0,
+          264.2213439941406
+        ],
+        "width_px": 726,
+        "height_px": 361
+      },
+      {
+        "id": "z_page_inset",
+        "file": "candidates/figure_20_z_page_inset.png",
+        "method": "page_inset_fallback",
+        "clip_pt": [
+          24.0,
+          40.0,
+          568.0,
+          729.0
+        ],
+        "width_px": 1632,
+        "height_px": 2067
+      }
+    ]
+  },
+  {
+    "figure_number": "21",
+    "caption": "Performance plots versus input frequency (,).",
+    "page": 10,
+    "file": "figure_21.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.432,
+      "width_column_ratio": 0.864,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.398,
+      "width_reference_ratio": 0.796,
+      "spans_midline": false,
+      "bbox": [
+        326.0400085449219,
+        293.15802001953125,
+        532.97998046875,
+        450.1180419921875
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_21_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          284.9888000488281,
+          556.0,
+          453.9413757324219
+        ],
+        "width_px": 726,
+        "height_px": 508
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_21_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          323.0400085449219,
+          290.15802001953125,
+          535.97998046875,
+          453.1180419921875
+        ],
+        "width_px": 639,
+        "height_px": 490
+      }
+    ]
+  },
+  {
+    "figure_number": "19",
+    "caption": "Offset values on four different chips.",
+    "page": 10,
+    "file": "figure_19.png",
+    "selected_candidate": "c_column_raster",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.288,
+      "width_column_ratio": 0.576,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.485,
+      "width_reference_ratio": 0.969,
+      "spans_midline": false,
+      "bbox": [
+        39.0,
+        295.13800048828125,
+        291.0,
+        491.0980224609375
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_19_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          284.5686950683594,
+          278.0,
+          495.8213806152344
+        ],
+        "width_px": 726,
+        "height_px": 635
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_19_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          36.0,
+          292.13800048828125,
+          294.0,
+          494.0980224609375
+        ],
+        "width_px": 774,
+        "height_px": 607
+      }
+    ]
+  },
+  {
+    "figure_number": "24",
+    "caption": "Power consumption breakdown at,.",
+    "page": 11,
+    "file": "figure_24.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.462,
+      "width_column_ratio": 0.924,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.363,
+      "width_reference_ratio": 0.727,
+      "spans_midline": false,
+      "bbox": [
+        333.0,
+        64.13800048828125,
+        522.0,
+        181.13800048828125
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_24_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          36.0,
+          556.0,
+          186.1013641357422
+        ],
+        "width_px": 726,
+        "height_px": 451
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_24_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          330.0,
+          61.13800048828125,
+          525.0,
+          184.13800048828125
+        ],
+        "width_px": 585,
+        "height_px": 370
+      }
+    ]
+  },
+  {
+    "figure_number": "22",
+    "caption": "SNDR versus input frequency for sampling frequencies of 1 GHz,2 GHz, 2.8 GHz and 3 GHz.",
+    "page": 11,
+    "file": "figure_22.png",
+    "selected_candidate": "a_column_vector",
+    "selection_note": "verified_default_candidate",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.36,
+      "width_reference_ratio": 0.719,
+      "spans_midline": false,
+      "bbox": [
+        70.0199966430664,
+        64.13801574707031,
+        256.9800109863281,
+        206.0980224609375
+      ],
+      "probe": "caption_column"
+    },
+    "figure_span": {
+      "span": "single_column",
+      "column": "left",
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "single_column"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_22_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          36.0,
+          36.0,
+          278.0,
+          210.3413543701172
+        ],
+        "width_px": 726,
+        "height_px": 524
+      },
+      {
+        "id": "c_column_raster",
+        "file": "candidates/figure_22_c_column_raster.png",
+        "method": "column_raster_union",
+        "clip_pt": [
+          67.0199966430664,
+          61.13801574707031,
+          259.9800109863281,
+          209.0980224609375
+        ],
+        "width_px": 579,
+        "height_px": 445
+      }
+    ]
+  },
+  {
+    "figure_number": "23",
+    "caption": "SNDR versus input signal level for three input frequencies.",
+    "page": 11,
+    "file": "figure_23.png",
+    "selected_candidate": "d_full_width_raster",
+    "selection_note": "manual_fitz_3x_crop_verified",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "left",
+      "width_page_ratio": 0.425,
+      "width_column_ratio": 0.849,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": {
+      "layout": "full_width",
+      "column": null,
+      "width_page_ratio": 0.92,
+      "width_reference_ratio": 0.92,
+      "spans_midline": true,
+      "bbox": [
+        69.0,
+        240.11801147460938,
+        547.1610107421875,
+        398.0979919433594
+      ],
+      "probe": "caption_column_plus_wide"
+    },
+    "figure_span": {
+      "span": "full_width",
+      "column": null,
+      "source": "content",
+      "caption_layout": "single_column",
+      "content_layout": "full_width"
+    },
+    "candidates": [
+      {
+        "id": "b_full_width_vector",
+        "file": "candidates/figure_23_b_full_width_vector.png",
+        "method": "full_width_region_above_caption",
+        "clip_pt": [
+          36.0,
+          240.10910034179688,
+          556.0,
+          402.46136474609375
+        ],
+        "width_px": 1560,
+        "height_px": 488
+      },
+      {
+        "id": "d_full_width_raster",
+        "file": "candidates/figure_23_d_full_width_raster.png",
+        "method": "full_width_raster_union",
+        "clip_pt": [
+          66.0,
+          237.11801147460938,
+          550.1610107421875,
+          401.0979919433594
+        ],
+        "width_px": 1453,
+        "height_px": 493
+      }
+    ]
+  },
+  {
+    "figure_number": "25",
+    "caption": "Energy per conversion for all ADCs withpublished atISSCC and VLSI conferences from 1997 to 2012.",
+    "page": 11,
+    "file": "figure_25.png",
+    "selected_candidate": "z_page_inset",
+    "selection_note": "manual_fitz_3x_crop_verified",
+    "caption_layout": {
+      "layout": "single_column",
+      "column": "right",
+      "width_page_ratio": 0.485,
+      "width_column_ratio": 0.969,
+      "spans_midline": false,
+      "centered": false
+    },
+    "content_layout": null,
+    "figure_span": {
+      "span": "single_column",
+      "column": "right",
+      "source": "caption",
+      "caption_layout": "single_column",
+      "content_layout": "ambiguous"
+    },
+    "candidates": [
+      {
+        "id": "a_column_vector",
+        "file": "candidates/figure_25_a_column_vector.png",
+        "method": "column_region_above_caption",
+        "clip_pt": [
+          314.0,
+          423.22882080078125,
+          556.0,
+          559.1813354492188
+        ],
+        "width_px": 726,
+        "height_px": 409
+      },
+      {
+        "id": "z_page_inset",
+        "file": "candidates/figure_25_z_page_inset.png",
+        "method": "page_inset_fallback",
+        "clip_pt": [
+          24.0,
+          40.0,
+          568.0,
+          729.0
+        ],
+        "width_px": 1632,
+        "height_px": 2067
+      }
+    ]
+  }
+]

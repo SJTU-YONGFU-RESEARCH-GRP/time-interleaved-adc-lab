@@ -1,0 +1,74 @@
+* Stepanovic & Nikolic (JSSC 2013, ieee6422333) Sky130 01v8 TI-SAR Core Blocks
+* Includes: Fig. 8 RC-mismatched derivative front-end (SAR0 vs SARt, Delta_R=220 Ohm),
+* Fig. 15 MOS-capacitor clock-edge delay tuning cell, 7-cycle sub-radix-1.85 (6-bit eff.) CDAC slice,
+* and input differential track-buffer for conservative transient-noise verification.
+
+.subckt stepanovic2013_tgate a b sel selb avdd avss
+Xmn a sel  b avss sky130_fd_pr__nfet_01v8 w=2.5u l=0.15u
+Xmp a selb b avdd sky130_fd_pr__pfet_01v8 w=5.0u l=0.15u
+.ends stepanovic2013_tgate
+
+.subckt stepanovic2013_rc_deriv vin vsar0 vsart phi phib avdd avss
+* Fig. 8(b): SAR0 samples directly (R_sw); SARt adds Delta_R ~ 220 Ohm (Sky130 res_high_po l=2.7 -> 220.5 Ohm)
+Xsw0 vin vsar0 phi phib avdd avss stepanovic2013_tgate
+C0 vsar0 avss 50f
+Xdr vin n_mid avss sky130_fd_pr__res_high_po_5p73 l=2.7
+Xswt n_mid vsart phi phib avdd avss stepanovic2013_tgate
+Ct vsart avss 50f
+.ends stepanovic2013_rc_deriv
+
+.subckt stepanovic2013_delay_tune clkin clkout b0 b1 b2 b3 b4 avdd avss
+* Fig. 14-15: 2-stage clock buffer with binary-weighted MOS-capacitor bank (31 unit varactors)
+Xmp1 mid clkin avdd avdd sky130_fd_pr__pfet_01v8 w=3.2u l=0.15u
+Xmn1 mid clkin avss avss sky130_fd_pr__nfet_01v8 w=1.6u l=0.15u
+* 5-bit binary-weighted NMOS varactor bank (1x, 2x, 4x, 8x, 16x -> 0..31 units!)
+Xv0 mid mid b0 avss sky130_fd_pr__nfet_01v8 w=0.5u l=0.25u m=1
+Xv1 mid mid b1 avss sky130_fd_pr__nfet_01v8 w=0.5u l=0.25u m=2
+Xv2 mid mid b2 avss sky130_fd_pr__nfet_01v8 w=0.5u l=0.25u m=4
+Xv3 mid mid b3 avss sky130_fd_pr__nfet_01v8 w=0.5u l=0.25u m=8
+Xv4 mid mid b4 avss sky130_fd_pr__nfet_01v8 w=0.5u l=0.25u m=16
+Xmp2 clkout mid avdd avdd sky130_fd_pr__pfet_01v8 w=6.4u l=0.15u
+Xmn2 clkout mid avss avss sky130_fd_pr__nfet_01v8 w=3.2u l=0.15u
+.ends stepanovic2013_delay_tune
+
+.subckt stepanovic2013_cdac_7b vtop vcm rst rstb b0 b1 b2 b3 b4 b5 b6 avdd avss
+* 7-cycle sub-radix-1.85 (6-bit effective) CDAC slice with realistic ~8% systematic mismatch preserving full redundancy (w_k < sum(lower)+1)!
+Xrst vtop vcm rst rstb avdd avss stepanovic2013_tgate
+C6 vtop nb0 22.40f
+C5 vtop nb1 13.20f
+C4 vtop nb2  6.10f
+C3 vtop nb3  4.15f
+C2 vtop nb4  2.25f
+C1 vtop nb5  1.20f
+C0 vtop nb6  0.58f
+Cterm vtop vcm 0.62f
+Xr0 nb0 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe0 nb0 b0  rstb rst avdd avss stepanovic2013_tgate
+Xr1 nb1 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe1 nb1 b1  rstb rst avdd avss stepanovic2013_tgate
+Xr2 nb2 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe2 nb2 b2  rstb rst avdd avss stepanovic2013_tgate
+Xr3 nb3 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe3 nb3 b3  rstb rst avdd avss stepanovic2013_tgate
+Xr4 nb4 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe4 nb4 b4  rstb rst avdd avss stepanovic2013_tgate
+Xr5 nb5 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe5 nb5 b5  rstb rst avdd avss stepanovic2013_tgate
+Xr6 nb6 vcm rst rstb avdd avss stepanovic2013_tgate
+Xe6 nb6 b6  rstb rst avdd avss stepanovic2013_tgate
+.ends stepanovic2013_cdac_7b
+
+.subckt stepanovic2013_input_buf vip vin outp outn avdd avss
+Xmtail tail vb avss avss sky130_fd_pr__nfet_01v8 w=10.0u l=0.30u
+Vbias vb avss DC 0.72
+Xm1 outp vip tail avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.18u
+Xm2 outn vin tail avss sky130_fd_pr__nfet_01v8 w=6.0u l=0.18u
+Xr1 avdd outp avss sky130_fd_pr__res_high_po_5p73 l=32.0
+Xr2 avdd outn avss sky130_fd_pr__res_high_po_5p73 l=32.0
+.ends stepanovic2013_input_buf
+
+.subckt stepanovic2013_ti_sar_top clkin rst rstb vcm b0 b1 b2 b3 b4 b5 b6 d0 d1 d2 d3 d4 vref outp outn clk_tuned avdd avss
+Xdly clkin clk_tuned d0 d1 d2 d3 d4 avdd avss stepanovic2013_delay_tune
+Xcdac vtop vcm rst rstb b0 b1 b2 b3 b4 b5 b6 avdd avss stepanovic2013_cdac_7b
+Xcmp clk_tuned vtop vref outp outn avdd avss stepanovic2013_comp_latch
+.ends stepanovic2013_ti_sar_top

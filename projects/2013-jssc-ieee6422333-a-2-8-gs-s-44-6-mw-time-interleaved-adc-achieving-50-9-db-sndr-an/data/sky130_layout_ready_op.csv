@@ -1,6 +1,2 @@
-metric,value,unit
-vh0_hold,0.6112,V
-vh1_hold,0.6106,V
-q0n_peak,0.7849,V
-q1n_peak,1.8622,V
-rtl_yosys_cells,3,cells
+n_points,clk_tuned_pp_v,outp_pp_v,delay_span_ps
+2163,1.8217,1.8987,34.86

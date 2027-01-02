@@ -1,20 +1,13 @@
 {
   "repo": "time-interleaved-adc",
   "slug": "2013-jssc-ieee6422333-a-2-8-gs-s-44-6-mw-time-interleaved-adc-achieving-50-9-db-sndr-an",
-  "tag": "ti_2013_6422333",
   "skill_version": "2.0.0",
-  "n_bits": 10,
-  "fs_hz": 2800000000.0,
-  "osr": 1,
-  "has_top_spice": true,
-  "has_layout_ready_spice": true,
-  "has_rtl_v": true,
-  "full_transistor_macro": true,
-  "rtl_top": "ti_2013_6422333_digital",
-  "rtl_yosys_cells": 3,
-  "py_sndr_db": 44.88,
-  "implementation_tier": "T3_canonical_template",
-  "synthetic_artifacts_stripped": true,
-  "paper_mentions_calibration": false,
-  "sky130_cal_verified": false
+  "implementation_tier": "T1_deep_dive",
+  "engines": [
+    "python",
+    "spectre_veriloga",
+    "spectre_sky130_01v8",
+    "verilog_rtl"
+  ],
+  "rtl_yosys_cells": 76
 }

@@ -1,0 +1,12 @@
+parameter,paper_value,unit
+fs,2.8,GS/s
+channels,24,TI-SAR
+resolution,11,bit (radix 1.85)
+peak_sndr,50.9,dB
+sndr_1380mhz_before,31.6,dB
+sndr_1380mhz_after,49.7,dB
+sfdr_1380mhz_before,39.2,dB
+sfdr_1380mhz_after,59.0,dB
+erbw,1.5,GHz
+power,44.6,mW
+fom_nyquist,76,fJ/conv-step

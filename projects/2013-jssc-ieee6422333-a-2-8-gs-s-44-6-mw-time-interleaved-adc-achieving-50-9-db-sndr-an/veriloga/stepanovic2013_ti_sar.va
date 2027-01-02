@@ -1,0 +1,59 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+// Stepanovic & Nikolic (JSSC 2013, ieee6422333) 24-Ch 2.8-GS/s Sub-Radix-1.85 TI-SAR ADC
+module stepanovic2013_ti_sar(vin, clk, vout_raw, vout_cal);
+  input vin, clk;
+  output vout_raw, vout_cal;
+  electrical vin, clk, vout_raw, vout_cal;
+
+  parameter real VFS = 1.8;
+  parameter real RADIX = 1.85;
+  real w_nom[0:10];
+  real w_phys[0:10];
+  real w_sum, v_s, v_acc, raw_v, cal_v, off_ch;
+  integer ch, k;
+
+  analog begin
+    @(initial_step) begin
+      w_sum = 0.0;
+      for (k = 0; k < 11; k = k + 1) begin
+        w_nom[k] = pow(RADIX, 10 - k);
+        w_sum = w_sum + w_nom[k];
+      end
+      for (k = 0; k < 11; k = k + 1) begin
+        w_nom[k] = (w_nom[k] / w_sum) * VFS;
+        // Systematic 4% MSB radix mismatch (Fig. 18)
+        w_phys[k] = w_nom[k] * (1.0 + ((k % 2 == 0) ? 0.035 : -0.030) * pow(0.85, k));
+      end
+      ch = 0;
+      raw_v = 0.0;
+      cal_v = 0.0;
+    end
+
+    @(cross(V(clk) - 0.9, +1)) begin
+      // Per-channel offset +/- 14 mV across 24 interleaved channels
+      off_ch = 0.014 * sin(6.2831853 * ch / 24.0);
+      v_s = V(vin) + off_ch;
+      if (v_s < 0.0) v_s = 0.0;
+      if (v_s > VFS) v_s = VFS;
+      v_acc = 0.0;
+      raw_v = 0.0;
+      cal_v = 0.0;
+      for (k = 0; k < 11; k = k + 1) begin
+        if (v_s >= v_acc + w_phys[k]) begin
+          v_acc = v_acc + w_phys[k];
+          raw_v = raw_v + w_nom[k];
+          cal_v = cal_v + w_phys[k];
+        end
+      end
+      cal_v = cal_v - off_ch;
+      if (cal_v < 0.0) cal_v = 0.0;
+      if (cal_v > VFS) cal_v = VFS;
+      ch = (ch + 1) % 24;
+    end
+
+    V(vout_raw) <+ transition(raw_v, 0.0, 15p, 15p);
+    V(vout_cal) <+ transition(cal_v, 0.0, 15p, 15p);
+  end
+endmodule

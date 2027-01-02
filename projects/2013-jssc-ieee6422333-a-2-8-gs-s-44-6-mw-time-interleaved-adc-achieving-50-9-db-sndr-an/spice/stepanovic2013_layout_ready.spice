@@ -1,0 +1,10 @@
+* Stepanovic & Nikolic (JSSC 2013, ieee6422333) Layout-Ready Sky130 01v8 Macro
+.subckt stepanovic2013_dummy_cell avdd avss
+Xdum_n avss avss avss avss sky130_fd_pr__nfet_01v8 w=4.0u l=0.15u
+Xdum_p avdd avdd avdd avdd sky130_fd_pr__pfet_01v8 w=3.8u l=0.15u
+.ends stepanovic2013_dummy_cell
+
+.subckt stepanovic2013_layout_ready clkin rst rstb vcm b0 b1 b2 b3 b4 b5 b6 d0 d1 d2 d3 d4 vref outp outn clk_tuned avdd avss dvdd dvss
+Xcore clkin rst rstb vcm b0 b1 b2 b3 b4 b5 b6 d0 d1 d2 d3 d4 vref outp outn clk_tuned avdd avss stepanovic2013_ti_sar_top
+Xdum avdd avss stepanovic2013_dummy_cell
+.ends stepanovic2013_layout_ready
