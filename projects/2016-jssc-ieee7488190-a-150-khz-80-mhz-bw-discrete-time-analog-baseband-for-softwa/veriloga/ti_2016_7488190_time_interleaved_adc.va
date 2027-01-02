@@ -1,0 +1,5 @@
+`include "disciplines.vams"
+module ti_2016_7488190_va(vin, vout);
+  input vin; output vout; electrical vin, vout;
+  analog begin V(vout) <+ floor(max(0.0,min(1.8,V(vin)))/1.8*255+0.5)*1.8/255; end
+endmodule

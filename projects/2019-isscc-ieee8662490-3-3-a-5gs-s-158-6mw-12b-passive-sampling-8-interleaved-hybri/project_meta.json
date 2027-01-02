@@ -1,0 +1,18 @@
+{
+  "repo": "time-interleaved-adc",
+  "orig_category": "time-interleaved",
+  "slug": "2019-isscc-ieee8662490-3-3-a-5gs-s-158-6mw-12b-passive-sampling-8-interleaved-hybri",
+  "tag": "ti_2019_8662490",
+  "skill_version": "1.9.2",
+  "n_bits": 12,
+  "fs_hz": 5000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2019_8662490_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 49.51,
+  "calibrated": false
+}

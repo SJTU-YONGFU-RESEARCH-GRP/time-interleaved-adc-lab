@@ -1,0 +1,18 @@
+{
+  "repo": "time-interleaved-adc",
+  "orig_category": "time-interleaved",
+  "slug": "2023-jssc-ieee9930342-a-1-41-pj-b-224-gb-s-pam4-6-bit-adc-based-serdes-receiver-wi",
+  "tag": "ti_2023_9930342",
+  "skill_version": "1.9.2",
+  "n_bits": 6,
+  "fs_hz": 1000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2023_9930342_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 36.82,
+  "calibrated": false
+}

@@ -1,0 +1,18 @@
+{
+  "repo": "time-interleaved-adc",
+  "orig_category": "pipelined-adc, time-interleaved",
+  "slug": "2021-jssc-ieee9288853-a-four-element-500-mhz-40-mw-6-bit-adc-enabled-time-domain-s",
+  "tag": "ti_2021_9288853",
+  "skill_version": "1.9.2",
+  "n_bits": 6,
+  "fs_hz": 1000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2021_9288853_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 36.7,
+  "calibrated": false
+}

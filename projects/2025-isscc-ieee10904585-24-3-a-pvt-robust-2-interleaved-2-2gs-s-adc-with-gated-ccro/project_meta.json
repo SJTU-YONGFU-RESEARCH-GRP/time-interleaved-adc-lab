@@ -1,0 +1,18 @@
+{
+  "repo": "time-interleaved-adc",
+  "orig_category": "time-interleaved",
+  "slug": "2025-isscc-ieee10904585-24-3-a-pvt-robust-2-interleaved-2-2gs-s-adc-with-gated-ccro",
+  "tag": "ti_2025_10904585",
+  "skill_version": "1.9.2",
+  "n_bits": 10,
+  "fs_hz": 2200000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2025_10904585_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 49.47,
+  "calibrated": false
+}

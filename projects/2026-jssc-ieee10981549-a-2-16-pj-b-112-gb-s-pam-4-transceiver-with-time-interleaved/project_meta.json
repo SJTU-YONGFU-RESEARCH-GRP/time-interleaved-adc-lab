@@ -1,0 +1,18 @@
+{
+  "repo": "time-interleaved-adc",
+  "orig_category": "time-interleaved",
+  "slug": "2026-jssc-ieee10981549-a-2-16-pj-b-112-gb-s-pam-4-transceiver-with-time-interleaved",
+  "tag": "ti_2026_10981549",
+  "skill_version": "1.9.2",
+  "n_bits": 4,
+  "fs_hz": 1000000000.0,
+  "osr": 1,
+  "has_top_spice": true,
+  "has_layout_ready_spice": true,
+  "has_rtl_v": true,
+  "full_transistor_macro": true,
+  "rtl_top": "ti_2026_10981549_digital",
+  "rtl_yosys_cells": 3,
+  "py_sndr_db": 23.3,
+  "calibrated": false
+}
